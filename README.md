@@ -23,6 +23,12 @@ Test split, 96 files, 9 European species (full methods and limits in [`docs/REPO
 - Raw scores are over-confident between 0.5 and 0.8. Recalibration fitted on development data fixes most of it.
 - A geographic and seasonal prior leaves the closed set unchanged and corrects 5 open-set answers (none made worse).
 
+## Triage: how much listening can a detector save?
+
+A second study on top of the lab: a passive sensor records all day, experts can only listen to a fraction, so the detector ranks one-minute slots and a human listens to the top ones. On 5 hours of **synthetic** streams with exact ground truth (real iNaturalist clips mixed into synthetic noise), listening to 20% of the minutes finds 92% of the focal-species minutes [95% CI 0.82, 1.00], against 20% for random sampling. A human voice detector shows how many speech minutes would still reach a listener (6 of 24 at the operating point). The numbers show the method works on this construction, not field performance. Details, limits and the pyannote caveat: [`triage/TRIAGE_REPORT.md`](triage/TRIAGE_REPORT.md).
+
+![Recall as a function of listening share](triage/results/fig_triage_curve.png)
+
 ## Limits, said plainly
 
 - Labels are weak and partial: one verified species per file, so a real background species counts as an error. Precision and calibration are pessimistic.
@@ -38,6 +44,7 @@ Test split, 96 files, 9 European species (full methods and limits in [`docs/REPO
 | `scripts/` | Numbered pipeline, run in order |
 | `src/birdsonglab/evalkit.py` | Metrics, bootstrap, calibration |
 | `results/` | Metrics, figures, window-level model outputs (`results/raw/`) |
+| `triage/` | Listening-triage study: scripts, streams' scores, report |
 | `demo/index.html` | Local review demo. Open it in a browser. Not deployed |
 | `data/manifest.csv` | Every recording with author, licence, source URL, date |
 | `requirements.lock` | Pinned versions (birdnet 1.6.0, Python 3.12) |

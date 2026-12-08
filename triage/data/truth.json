@@ -1,0 +1,4552 @@
+[
+ {
+  "stream": 0,
+  "split": "dev",
+  "minute": 0,
+  "floor_db": -56.607895247774955,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Phylloscopus collybita",
+    "clip": 6234292698,
+    "start": 8.5075625,
+    "end": 14.730520833333333
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Erithacus rubecula",
+    "clip": 6185104829,
+    "start": 42.857645833333336,
+    "end": 54.857645833333336
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Turdus merula",
+    "clip": 5141020155,
+    "start": 11.594375,
+    "end": 23.594375
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 0,
+  "split": "dev",
+  "minute": 1,
+  "floor_db": -57.08277951849499,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 0,
+  "split": "dev",
+  "minute": 2,
+  "floor_db": -57.42837682159107,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 0,
+  "split": "dev",
+  "minute": 3,
+  "floor_db": -57.46325444413113,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Phylloscopus collybita",
+    "clip": 6934508355,
+    "start": 25.090520833333333,
+    "end": 37.090520833333336
+   },
+   {
+    "kind": "wind",
+    "start": 12.134958333333334,
+    "end": 32.41466666666667
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 0,
+  "split": "dev",
+  "minute": 4,
+  "floor_db": -58.79694572959048,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Turdus merula",
+    "clip": 4600072668,
+    "start": 33.30025,
+    "end": 45.30025
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Cyanistes caeruleus",
+    "clip": 6550920014,
+    "start": 39.696895833333336,
+    "end": 51.696895833333336
+   },
+   {
+    "kind": "speech",
+    "start": 22.325541666666666,
+    "end": 49.82875
+   }
+  ],
+  "has_focal": false,
+  "has_speech": true
+ },
+ {
+  "stream": 0,
+  "split": "dev",
+  "minute": 5,
+  "floor_db": -58.22558331095424,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 0,
+  "split": "dev",
+  "minute": 6,
+  "floor_db": -57.51611044744522,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 0,
+  "split": "dev",
+  "minute": 7,
+  "floor_db": -59.0,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Parus major",
+    "clip": 5938260452,
+    "start": 39.63041666666667,
+    "end": 51.63041666666667
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Turdus merula",
+    "clip": 5140151154,
+    "start": 35.531125,
+    "end": 47.531125
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 0,
+  "split": "dev",
+  "minute": 8,
+  "floor_db": -58.712779994997256,
+  "events": [
+   {
+    "kind": "speech",
+    "start": 11.84475,
+    "end": 47.667520833333334
+   }
+  ],
+  "has_focal": false,
+  "has_speech": true
+ },
+ {
+  "stream": 0,
+  "split": "dev",
+  "minute": 9,
+  "floor_db": -57.89005315768293,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Fringilla coelebs",
+    "clip": 6399995654,
+    "start": 0.3475416666666667,
+    "end": 12.347541666666666
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Cyanistes caeruleus",
+    "clip": 4522740526,
+    "start": 0.9338333333333333,
+    "end": 12.933833333333334
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 0,
+  "split": "dev",
+  "minute": 10,
+  "floor_db": -57.38640402554503,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Erithacus rubecula",
+    "clip": 6431407038,
+    "start": 10.883229166666666,
+    "end": 17.983229166666668
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 0,
+  "split": "dev",
+  "minute": 11,
+  "floor_db": -57.75076432666588,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 0,
+  "split": "dev",
+  "minute": 12,
+  "floor_db": -56.98229303933616,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 0,
+  "split": "dev",
+  "minute": 13,
+  "floor_db": -55.77860110143325,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 0,
+  "split": "dev",
+  "minute": 14,
+  "floor_db": -54.87690024976366,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Columba palumbus",
+    "clip": 6163123365,
+    "start": 45.645895833333334,
+    "end": 57.645895833333334
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Cyanistes caeruleus",
+    "clip": 6550920014,
+    "start": 25.231708333333334,
+    "end": 37.23170833333333
+   },
+   {
+    "kind": "vehicle",
+    "start": 14.0236875,
+    "end": 42.2768125
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 0,
+  "split": "dev",
+  "minute": 15,
+  "floor_db": -54.231918272222785,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 0,
+  "split": "dev",
+  "minute": 16,
+  "floor_db": -53.62774287987599,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Sylvia atricapilla",
+    "clip": 5133897141,
+    "start": 50.205020833333336,
+    "end": 57.504979166666665
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 0,
+  "split": "dev",
+  "minute": 17,
+  "floor_db": -54.14084002345607,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Sylvia atricapilla",
+    "clip": 4994136989,
+    "start": 2.1376875,
+    "end": 14.1376875
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 0,
+  "split": "dev",
+  "minute": 18,
+  "floor_db": -54.964562754158855,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Turdus merula",
+    "clip": 5168028826,
+    "start": 22.644,
+    "end": 34.644
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 0,
+  "split": "dev",
+  "minute": 19,
+  "floor_db": -55.77051487119989,
+  "events": [
+   {
+    "kind": "vehicle",
+    "start": 7.404625,
+    "end": 28.697125
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 0,
+  "split": "dev",
+  "minute": 20,
+  "floor_db": -55.2345099797064,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 0,
+  "split": "dev",
+  "minute": 21,
+  "floor_db": -55.24881831695104,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 0,
+  "split": "dev",
+  "minute": 22,
+  "floor_db": -55.24117150015353,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Phylloscopus collybita",
+    "clip": 5935758497,
+    "start": 27.048208333333335,
+    "end": 39.048208333333335
+   },
+   {
+    "kind": "vehicle",
+    "start": 22.405166666666666,
+    "end": 48.58629166666667
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 0,
+  "split": "dev",
+  "minute": 23,
+  "floor_db": -55.58954688942453,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 0,
+  "split": "dev",
+  "minute": 24,
+  "floor_db": -56.00256768928148,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 0,
+  "split": "dev",
+  "minute": 25,
+  "floor_db": -56.805188572687165,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 0,
+  "split": "dev",
+  "minute": 26,
+  "floor_db": -57.11196158646057,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 0,
+  "split": "dev",
+  "minute": 27,
+  "floor_db": -55.27885792098595,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Erithacus rubecula",
+    "clip": 6147690553,
+    "start": 0.7528541666666667,
+    "end": 12.752854166666667
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 0,
+  "split": "dev",
+  "minute": 28,
+  "floor_db": -54.557620848080596,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 0,
+  "split": "dev",
+  "minute": 29,
+  "floor_db": -55.12282492578843,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 1,
+  "split": "dev",
+  "minute": 0,
+  "floor_db": -55.31524870029655,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Turdus philomelos",
+    "clip": 6422267323,
+    "start": 38.87833333333333,
+    "end": 50.87833333333333
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 1,
+  "split": "dev",
+  "minute": 1,
+  "floor_db": -55.45707805584305,
+  "events": [
+   {
+    "kind": "wind",
+    "start": 18.07989583333333,
+    "end": 55.51285416666666
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 1,
+  "split": "dev",
+  "minute": 2,
+  "floor_db": -55.92145144328664,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 1,
+  "split": "dev",
+  "minute": 3,
+  "floor_db": -57.51819761158067,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Turdus philomelos",
+    "clip": 6334426000,
+    "start": 18.483833333333333,
+    "end": 30.483833333333333
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Columba palumbus",
+    "clip": 3747102509,
+    "start": 20.573083333333333,
+    "end": 29.884291666666666
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 1,
+  "split": "dev",
+  "minute": 4,
+  "floor_db": -56.81324920557183,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Cyanistes caeruleus",
+    "clip": 6147498675,
+    "start": 15.247020833333334,
+    "end": 27.247020833333334
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Fringilla coelebs",
+    "clip": 5108381856,
+    "start": 6.167583333333333,
+    "end": 18.167583333333333
+   },
+   {
+    "kind": "wind",
+    "start": 11.95425,
+    "end": 59.70647916666667
+   },
+   {
+    "kind": "rain",
+    "start": 18.114395833333333,
+    "end": 54.46308333333333
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 1,
+  "split": "dev",
+  "minute": 5,
+  "floor_db": -55.997705193187926,
+  "events": [
+   {
+    "kind": "wind",
+    "start": 19.43975,
+    "end": 56.54025
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 1,
+  "split": "dev",
+  "minute": 6,
+  "floor_db": -56.42169112990281,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Fringilla coelebs",
+    "clip": 5108381856,
+    "start": 0.07835416666666667,
+    "end": 12.078354166666667
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Erithacus rubecula",
+    "clip": 4935634159,
+    "start": 14.0280625,
+    "end": 22.9474375
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 1,
+  "split": "dev",
+  "minute": 7,
+  "floor_db": -55.396050095811695,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 1,
+  "split": "dev",
+  "minute": 8,
+  "floor_db": -55.067375012319665,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 1,
+  "split": "dev",
+  "minute": 9,
+  "floor_db": -55.21369641150617,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Turdus philomelos",
+    "clip": 6519345021,
+    "start": 12.7245625,
+    "end": 24.7245625
+   },
+   {
+    "kind": "wind",
+    "start": 15.863729166666667,
+    "end": 36.125145833333335
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 1,
+  "split": "dev",
+  "minute": 10,
+  "floor_db": -53.31289148847826,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 1,
+  "split": "dev",
+  "minute": 11,
+  "floor_db": -52.80489347667839,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Turdus philomelos",
+    "clip": 4522592006,
+    "start": 37.34941666666667,
+    "end": 47.055375
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 1,
+  "split": "dev",
+  "minute": 12,
+  "floor_db": -54.05865384935333,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Sylvia atricapilla",
+    "clip": 4994136989,
+    "start": 11.2036875,
+    "end": 23.2036875
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 1,
+  "split": "dev",
+  "minute": 13,
+  "floor_db": -54.49317099306383,
+  "events": [
+   {
+    "kind": "vehicle",
+    "start": 16.681104166666668,
+    "end": 33.012229166666664
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 1,
+  "split": "dev",
+  "minute": 14,
+  "floor_db": -54.68789051497714,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Fringilla coelebs",
+    "clip": 5177136334,
+    "start": 17.6530625,
+    "end": 29.6530625
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 1,
+  "split": "dev",
+  "minute": 15,
+  "floor_db": -54.84135391129769,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Turdus merula",
+    "clip": 6133257758,
+    "start": 2.5336875,
+    "end": 14.5336875
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 1,
+  "split": "dev",
+  "minute": 16,
+  "floor_db": -53.814205998882876,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Sylvia atricapilla",
+    "clip": 6131586063,
+    "start": 44.0555625,
+    "end": 56.0555625
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 1,
+  "split": "dev",
+  "minute": 17,
+  "floor_db": -53.27887251758776,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 1,
+  "split": "dev",
+  "minute": 18,
+  "floor_db": -52.52726864413085,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Columba palumbus",
+    "clip": 3457193367,
+    "start": 44.51875,
+    "end": 47.328375
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Erithacus rubecula",
+    "clip": 6178846737,
+    "start": 44.675375,
+    "end": 56.675375
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 1,
+  "split": "dev",
+  "minute": 19,
+  "floor_db": -51.65336790818407,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 1,
+  "split": "dev",
+  "minute": 20,
+  "floor_db": -52.80924487730523,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 1,
+  "split": "dev",
+  "minute": 21,
+  "floor_db": -54.39550236966043,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Phylloscopus collybita",
+    "clip": 5141054612,
+    "start": 38.388729166666664,
+    "end": 43.9780625
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 1,
+  "split": "dev",
+  "minute": 22,
+  "floor_db": -54.16446008508279,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 1,
+  "split": "dev",
+  "minute": 23,
+  "floor_db": -54.38582456473312,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Erithacus rubecula",
+    "clip": 6147690553,
+    "start": 10.356416666666666,
+    "end": 22.356416666666668
+   },
+   {
+    "kind": "speech",
+    "start": 20.289520833333334,
+    "end": 58.12927083333334
+   }
+  ],
+  "has_focal": false,
+  "has_speech": true
+ },
+ {
+  "stream": 1,
+  "split": "dev",
+  "minute": 24,
+  "floor_db": -54.49455973290442,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Fringilla coelebs",
+    "clip": 6399995654,
+    "start": 46.52554166666667,
+    "end": 58.52554166666667
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 1,
+  "split": "dev",
+  "minute": 25,
+  "floor_db": -54.13406851109617,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 1,
+  "split": "dev",
+  "minute": 26,
+  "floor_db": -53.88134987117717,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Turdus philomelos",
+    "clip": 5063668381,
+    "start": 11.286729166666667,
+    "end": 23.286729166666667
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 1,
+  "split": "dev",
+  "minute": 27,
+  "floor_db": -53.70682948523145,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Erithacus rubecula",
+    "clip": 6133330117,
+    "start": 17.819666666666667,
+    "end": 29.819666666666667
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 1,
+  "split": "dev",
+  "minute": 28,
+  "floor_db": -55.04408303650919,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 1,
+  "split": "dev",
+  "minute": 29,
+  "floor_db": -53.86181276473018,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 2,
+  "split": "dev",
+  "minute": 0,
+  "floor_db": -54.60980382855521,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 2,
+  "split": "dev",
+  "minute": 1,
+  "floor_db": -54.108669468557764,
+  "events": [
+   {
+    "kind": "speech",
+    "start": 3.316895833333333,
+    "end": 36.537875
+   },
+   {
+    "kind": "vehicle",
+    "start": 8.268708333333333,
+    "end": 33.7189375
+   }
+  ],
+  "has_focal": false,
+  "has_speech": true
+ },
+ {
+  "stream": 2,
+  "split": "dev",
+  "minute": 2,
+  "floor_db": -54.15711590263451,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Fringilla coelebs",
+    "clip": 5134117914,
+    "start": 25.391895833333333,
+    "end": 37.391895833333336
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Cyanistes caeruleus",
+    "clip": 6550920014,
+    "start": 46.05377083333333,
+    "end": 58.05377083333333
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 2,
+  "split": "dev",
+  "minute": 3,
+  "floor_db": -53.847897216845794,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 2,
+  "split": "dev",
+  "minute": 4,
+  "floor_db": -53.64833085773757,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 2,
+  "split": "dev",
+  "minute": 5,
+  "floor_db": -53.93874546471161,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 2,
+  "split": "dev",
+  "minute": 6,
+  "floor_db": -53.096242727769855,
+  "events": [
+   {
+    "kind": "vehicle",
+    "start": 31.1918125,
+    "end": 50.228479166666666
+   },
+   {
+    "kind": "wind",
+    "start": 16.7848125,
+    "end": 53.131541666666664
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 2,
+  "split": "dev",
+  "minute": 7,
+  "floor_db": -52.97427245564375,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 2,
+  "split": "dev",
+  "minute": 8,
+  "floor_db": -53.669262903394646,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Cyanistes caeruleus",
+    "clip": 5134644781,
+    "start": 11.7988125,
+    "end": 23.7988125
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Turdus merula",
+    "clip": 5154439671,
+    "start": 42.98435416666667,
+    "end": 54.98435416666667
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 2,
+  "split": "dev",
+  "minute": 9,
+  "floor_db": -54.017399263352786,
+  "events": [
+   {
+    "kind": "speech",
+    "start": 21.520208333333333,
+    "end": 39.31883333333333
+   },
+   {
+    "kind": "vehicle",
+    "start": 10.701666666666666,
+    "end": 38.986625
+   }
+  ],
+  "has_focal": false,
+  "has_speech": true
+ },
+ {
+  "stream": 2,
+  "split": "dev",
+  "minute": 10,
+  "floor_db": -53.58897226077837,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Cyanistes caeruleus",
+    "clip": 5840188226,
+    "start": 25.710708333333333,
+    "end": 34.85358333333333
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Fringilla coelebs",
+    "clip": 5177136334,
+    "start": 18.575,
+    "end": 30.575
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 2,
+  "split": "dev",
+  "minute": 11,
+  "floor_db": -53.85217547914437,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 2,
+  "split": "dev",
+  "minute": 12,
+  "floor_db": -54.00921825647295,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Columba palumbus",
+    "clip": 5176812627,
+    "start": 23.3295625,
+    "end": 35.3295625
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 2,
+  "split": "dev",
+  "minute": 13,
+  "floor_db": -53.835326793326274,
+  "events": [
+   {
+    "kind": "speech",
+    "start": 2.1765833333333333,
+    "end": 35.446333333333335
+   },
+   {
+    "kind": "wind",
+    "start": 27.66989583333333,
+    "end": 50.33645833333333
+   },
+   {
+    "kind": "rain",
+    "start": 2.9577291666666667,
+    "end": 33.62470833333333
+   }
+  ],
+  "has_focal": false,
+  "has_speech": true
+ },
+ {
+  "stream": 2,
+  "split": "dev",
+  "minute": 14,
+  "floor_db": -53.622644353407445,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 2,
+  "split": "dev",
+  "minute": 15,
+  "floor_db": -54.3314209296291,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Erithacus rubecula",
+    "clip": 6185104829,
+    "start": 14.222291666666667,
+    "end": 26.222291666666667
+   },
+   {
+    "kind": "vehicle",
+    "start": 8.935729166666667,
+    "end": 34.91308333333333
+   },
+   {
+    "kind": "rain",
+    "start": 3.5648125,
+    "end": 35.8553125
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 2,
+  "split": "dev",
+  "minute": 16,
+  "floor_db": -55.75859605232542,
+  "events": [
+   {
+    "kind": "wind",
+    "start": 11.541041666666667,
+    "end": 59.83502083333333
+   },
+   {
+    "kind": "rain",
+    "start": 17.160145833333335,
+    "end": 49.6685
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 2,
+  "split": "dev",
+  "minute": 17,
+  "floor_db": -55.724519216946156,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 2,
+  "split": "dev",
+  "minute": 18,
+  "floor_db": -55.01658715043115,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 2,
+  "split": "dev",
+  "minute": 19,
+  "floor_db": -54.20732918920124,
+  "events": [
+   {
+    "kind": "rain",
+    "start": 5.839229166666667,
+    "end": 45.29022916666667
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 2,
+  "split": "dev",
+  "minute": 20,
+  "floor_db": -54.10795544300473,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Fringilla coelebs",
+    "clip": 6399995654,
+    "start": 15.575583333333332,
+    "end": 27.575583333333334
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Turdus merula",
+    "clip": 5141020155,
+    "start": 11.332270833333334,
+    "end": 23.332270833333332
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 2,
+  "split": "dev",
+  "minute": 21,
+  "floor_db": -53.69883221819159,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Columba palumbus",
+    "clip": 2597714895,
+    "start": 1.6535833333333334,
+    "end": 9.817270833333334
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Turdus merula",
+    "clip": 6188650568,
+    "start": 45.6656875,
+    "end": 57.6656875
+   },
+   {
+    "kind": "rain",
+    "start": 23.865708333333334,
+    "end": 55.966208333333334
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 2,
+  "split": "dev",
+  "minute": 22,
+  "floor_db": -53.7081105431359,
+  "events": [
+   {
+    "kind": "rain",
+    "start": 9.489916666666666,
+    "end": 57.26558333333333
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 2,
+  "split": "dev",
+  "minute": 23,
+  "floor_db": -55.297128749093815,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Cyanistes caeruleus",
+    "clip": 5134671477,
+    "start": 45.9575,
+    "end": 57.9575
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Fringilla coelebs",
+    "clip": 4407496288,
+    "start": 34.669125,
+    "end": 46.669125
+   },
+   {
+    "kind": "speech",
+    "start": 12.044916666666667,
+    "end": 33.284875
+   }
+  ],
+  "has_focal": false,
+  "has_speech": true
+ },
+ {
+  "stream": 2,
+  "split": "dev",
+  "minute": 24,
+  "floor_db": -55.386504657072514,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Columba palumbus",
+    "clip": 3457193367,
+    "start": 31.8396875,
+    "end": 34.6493125
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 2,
+  "split": "dev",
+  "minute": 25,
+  "floor_db": -54.191475157757914,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Turdus philomelos",
+    "clip": 5154536804,
+    "start": 29.9101875,
+    "end": 41.9101875
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 2,
+  "split": "dev",
+  "minute": 26,
+  "floor_db": -53.29547193678153,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 2,
+  "split": "dev",
+  "minute": 27,
+  "floor_db": -53.86340942472276,
+  "events": [
+   {
+    "kind": "wind",
+    "start": 35.330041666666666,
+    "end": 59.0701875
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 2,
+  "split": "dev",
+  "minute": 28,
+  "floor_db": -54.506576976706874,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Turdus philomelos",
+    "clip": 6133055540,
+    "start": 14.196479166666666,
+    "end": 26.196479166666666
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Columba palumbus",
+    "clip": 3902969465,
+    "start": 40.3533125,
+    "end": 44.370375
+   },
+   {
+    "kind": "speech",
+    "start": 10.3481875,
+    "end": 26.886895833333334
+   }
+  ],
+  "has_focal": true,
+  "has_speech": true
+ },
+ {
+  "stream": 2,
+  "split": "dev",
+  "minute": 29,
+  "floor_db": -54.26214930296897,
+  "events": [
+   {
+    "kind": "vehicle",
+    "start": 28.622229166666667,
+    "end": 56.530208333333334
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 3,
+  "split": "dev",
+  "minute": 0,
+  "floor_db": -55.608804455819794,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 3,
+  "split": "dev",
+  "minute": 1,
+  "floor_db": -54.408456854190625,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Turdus merula",
+    "clip": 5140212780,
+    "start": 40.290875,
+    "end": 43.490875
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Parus major",
+    "clip": 6422532382,
+    "start": 2.990479166666667,
+    "end": 12.830479166666667
+   },
+   {
+    "kind": "wind",
+    "start": 34.5349375,
+    "end": 55.05947916666667
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 3,
+  "split": "dev",
+  "minute": 2,
+  "floor_db": -54.00577920428545,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 3,
+  "split": "dev",
+  "minute": 3,
+  "floor_db": -53.60260253997068,
+  "events": [
+   {
+    "kind": "wind",
+    "start": 30.932166666666667,
+    "end": 58.890375
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 3,
+  "split": "dev",
+  "minute": 4,
+  "floor_db": -54.02194612210743,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 3,
+  "split": "dev",
+  "minute": 5,
+  "floor_db": -54.34645974378856,
+  "events": [
+   {
+    "kind": "rain",
+    "start": 13.718291666666667,
+    "end": 51.512208333333334
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 3,
+  "split": "dev",
+  "minute": 6,
+  "floor_db": -54.77062367464187,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Turdus philomelos",
+    "clip": 6519345021,
+    "start": 9.894333333333334,
+    "end": 21.894333333333332
+   },
+   {
+    "kind": "speech",
+    "start": 8.864895833333334,
+    "end": 34.40927083333333
+   },
+   {
+    "kind": "rain",
+    "start": 9.94825,
+    "end": 51.69860416666667
+   }
+  ],
+  "has_focal": true,
+  "has_speech": true
+ },
+ {
+  "stream": 3,
+  "split": "dev",
+  "minute": 7,
+  "floor_db": -55.01012505655381,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Parus major",
+    "clip": 5063356382,
+    "start": 40.9913125,
+    "end": 52.9913125
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 3,
+  "split": "dev",
+  "minute": 8,
+  "floor_db": -56.517508256034375,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 3,
+  "split": "dev",
+  "minute": 9,
+  "floor_db": -55.39651210238879,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Fringilla coelebs",
+    "clip": 5188367043,
+    "start": 21.654208333333333,
+    "end": 33.65420833333334
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Fringilla coelebs",
+    "clip": 5108381856,
+    "start": 46.66733333333333,
+    "end": 58.66733333333333
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 3,
+  "split": "dev",
+  "minute": 10,
+  "floor_db": -56.311370719837775,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 3,
+  "split": "dev",
+  "minute": 11,
+  "floor_db": -55.06879259745814,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 3,
+  "split": "dev",
+  "minute": 12,
+  "floor_db": -54.66575561707653,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Columba palumbus",
+    "clip": 6163123365,
+    "start": 42.13004166666666,
+    "end": 54.13004166666666
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Cyanistes caeruleus",
+    "clip": 6422195967,
+    "start": 23.879604166666667,
+    "end": 33.33014583333333
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 3,
+  "split": "dev",
+  "minute": 13,
+  "floor_db": -53.4365520408701,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 3,
+  "split": "dev",
+  "minute": 14,
+  "floor_db": -53.139234818932465,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Phylloscopus collybita",
+    "clip": 6519948355,
+    "start": 9.629041666666666,
+    "end": 21.629041666666666
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 3,
+  "split": "dev",
+  "minute": 15,
+  "floor_db": -53.81404669683221,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 3,
+  "split": "dev",
+  "minute": 16,
+  "floor_db": -54.08650352850156,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Fringilla coelebs",
+    "clip": 5188367043,
+    "start": 18.091916666666666,
+    "end": 30.091916666666666
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 3,
+  "split": "dev",
+  "minute": 17,
+  "floor_db": -54.629825569598566,
+  "events": [
+   {
+    "kind": "speech",
+    "start": 39.9594375,
+    "end": 58.38979166666667
+   }
+  ],
+  "has_focal": false,
+  "has_speech": true
+ },
+ {
+  "stream": 3,
+  "split": "dev",
+  "minute": 18,
+  "floor_db": -54.42663319713391,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 3,
+  "split": "dev",
+  "minute": 19,
+  "floor_db": -53.513135028723084,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 3,
+  "split": "dev",
+  "minute": 20,
+  "floor_db": -54.57178240697093,
+  "events": [
+   {
+    "kind": "wind",
+    "start": 20.712520833333333,
+    "end": 43.23202083333333
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 3,
+  "split": "dev",
+  "minute": 21,
+  "floor_db": -55.08428018081138,
+  "events": [
+   {
+    "kind": "vehicle",
+    "start": 32.51535416666667,
+    "end": 48.939166666666665
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 3,
+  "split": "dev",
+  "minute": 22,
+  "floor_db": -56.32750831866285,
+  "events": [
+   {
+    "kind": "vehicle",
+    "start": 1.26175,
+    "end": 24.465333333333334
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 3,
+  "split": "dev",
+  "minute": 23,
+  "floor_db": -56.82488295824731,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Erithacus rubecula",
+    "clip": 4522678558,
+    "start": 28.442291666666666,
+    "end": 40.44229166666667
+   },
+   {
+    "kind": "vehicle",
+    "start": 1.448125,
+    "end": 26.2285
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 3,
+  "split": "dev",
+  "minute": 24,
+  "floor_db": -56.35475332665059,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 3,
+  "split": "dev",
+  "minute": 25,
+  "floor_db": -55.351411122220654,
+  "events": [
+   {
+    "kind": "speech",
+    "start": 10.25425,
+    "end": 40.186791666666664
+   }
+  ],
+  "has_focal": false,
+  "has_speech": true
+ },
+ {
+  "stream": 3,
+  "split": "dev",
+  "minute": 26,
+  "floor_db": -55.15746441108368,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Turdus philomelos",
+    "clip": 6178846941,
+    "start": 23.336083333333335,
+    "end": 35.336083333333335
+   },
+   {
+    "kind": "wind",
+    "start": 19.032708333333332,
+    "end": 40.64352083333333
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 3,
+  "split": "dev",
+  "minute": 27,
+  "floor_db": -53.58621373936192,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Parus major",
+    "clip": 6566733497,
+    "start": 48.1718125,
+    "end": 54.1718125
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Fringilla coelebs",
+    "clip": 6399995654,
+    "start": 27.7331875,
+    "end": 39.7331875
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 3,
+  "split": "dev",
+  "minute": 28,
+  "floor_db": -54.311389262218135,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Sylvia atricapilla",
+    "clip": 4854910526,
+    "start": 44.175916666666666,
+    "end": 56.175916666666666
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Cyanistes caeruleus",
+    "clip": 6178881770,
+    "start": 26.638833333333334,
+    "end": 32.66283333333333
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 3,
+  "split": "dev",
+  "minute": 29,
+  "floor_db": -55.226470532780304,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Phylloscopus collybita",
+    "clip": 6871221367,
+    "start": 35.388729166666664,
+    "end": 41.388729166666664
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 4,
+  "split": "dev",
+  "minute": 0,
+  "floor_db": -53.43388314242619,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 4,
+  "split": "dev",
+  "minute": 1,
+  "floor_db": -53.56378928663101,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Phylloscopus collybita",
+    "clip": 5154172237,
+    "start": 53.069895833333334,
+    "end": 59.24641666666667
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Erithacus rubecula",
+    "clip": 6274197106,
+    "start": 19.118125,
+    "end": 30.963208333333334
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 4,
+  "split": "dev",
+  "minute": 2,
+  "floor_db": -53.037727201006476,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 4,
+  "split": "dev",
+  "minute": 3,
+  "floor_db": -53.17700413529162,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Turdus philomelos",
+    "clip": 6133055540,
+    "start": 30.047625,
+    "end": 42.047625
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Cyanistes caeruleus",
+    "clip": 5063367403,
+    "start": 2.1212916666666666,
+    "end": 9.61025
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 4,
+  "split": "dev",
+  "minute": 4,
+  "floor_db": -54.48394666713318,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Fringilla coelebs",
+    "clip": 6399995654,
+    "start": 20.32675,
+    "end": 32.32675
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Turdus merula",
+    "clip": 5108364633,
+    "start": 2.493125,
+    "end": 14.493125
+   },
+   {
+    "kind": "wind",
+    "start": 8.402145833333334,
+    "end": 53.2594375
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 4,
+  "split": "dev",
+  "minute": 5,
+  "floor_db": -54.29710979656506,
+  "events": [
+   {
+    "kind": "wind",
+    "start": 18.4789375,
+    "end": 41.00866666666667
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 4,
+  "split": "dev",
+  "minute": 6,
+  "floor_db": -54.27802368229435,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Cyanistes caeruleus",
+    "clip": 5134671477,
+    "start": 0.5630208333333333,
+    "end": 12.563020833333333
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 4,
+  "split": "dev",
+  "minute": 7,
+  "floor_db": -55.2277631407594,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 4,
+  "split": "dev",
+  "minute": 8,
+  "floor_db": -55.826071082145646,
+  "events": [
+   {
+    "kind": "wind",
+    "start": 17.3774375,
+    "end": 47.512875
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 4,
+  "split": "dev",
+  "minute": 9,
+  "floor_db": -55.51300634936405,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 4,
+  "split": "dev",
+  "minute": 10,
+  "floor_db": -55.87151604130095,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 4,
+  "split": "dev",
+  "minute": 11,
+  "floor_db": -55.0655575588263,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Cyanistes caeruleus",
+    "clip": 6147519869,
+    "start": 41.75833333333333,
+    "end": 53.75833333333333
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 4,
+  "split": "dev",
+  "minute": 12,
+  "floor_db": -53.61736811011482,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Erithacus rubecula",
+    "clip": 6133330117,
+    "start": 30.770083333333332,
+    "end": 42.77008333333333
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Erithacus rubecula",
+    "clip": 6431407038,
+    "start": 14.244583333333333,
+    "end": 21.344583333333333
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 4,
+  "split": "dev",
+  "minute": 13,
+  "floor_db": -54.60254861814803,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 4,
+  "split": "dev",
+  "minute": 14,
+  "floor_db": -54.41394779526662,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Phylloscopus collybita",
+    "clip": 5154785499,
+    "start": 15.268354166666667,
+    "end": 19.1286875
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 4,
+  "split": "dev",
+  "minute": 15,
+  "floor_db": -55.343824511602755,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 4,
+  "split": "dev",
+  "minute": 16,
+  "floor_db": -55.32682340558603,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 4,
+  "split": "dev",
+  "minute": 17,
+  "floor_db": -56.87120630094364,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 4,
+  "split": "dev",
+  "minute": 18,
+  "floor_db": -56.157109175684795,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 4,
+  "split": "dev",
+  "minute": 19,
+  "floor_db": -55.67518088457682,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 4,
+  "split": "dev",
+  "minute": 20,
+  "floor_db": -55.761454581263294,
+  "events": [
+   {
+    "kind": "vehicle",
+    "start": 17.26175,
+    "end": 44.41475
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 4,
+  "split": "dev",
+  "minute": 21,
+  "floor_db": -56.29137912482842,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 4,
+  "split": "dev",
+  "minute": 22,
+  "floor_db": -57.039384759784724,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 4,
+  "split": "dev",
+  "minute": 23,
+  "floor_db": -56.1528878331373,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 4,
+  "split": "dev",
+  "minute": 24,
+  "floor_db": -56.72590905018445,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Turdus merula",
+    "clip": 5154439671,
+    "start": 40.07566666666666,
+    "end": 52.07566666666666
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 4,
+  "split": "dev",
+  "minute": 25,
+  "floor_db": -57.55210403522273,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Turdus philomelos",
+    "clip": 6423014431,
+    "start": 45.10572916666667,
+    "end": 57.10572916666667
+   },
+   {
+    "kind": "wind",
+    "start": 9.8826875,
+    "end": 54.60389583333333
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 4,
+  "split": "dev",
+  "minute": 26,
+  "floor_db": -58.25588292817777,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 4,
+  "split": "dev",
+  "minute": 27,
+  "floor_db": -58.32134900289226,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Turdus merula",
+    "clip": 4872179836,
+    "start": 42.470395833333335,
+    "end": 46.580333333333336
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 4,
+  "split": "dev",
+  "minute": 28,
+  "floor_db": -59.0,
+  "events": [
+   {
+    "kind": "wind",
+    "start": 7.655833333333334,
+    "end": 45.27875
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 4,
+  "split": "dev",
+  "minute": 29,
+  "floor_db": -58.27152913399596,
+  "events": [
+   {
+    "kind": "vehicle",
+    "start": 28.885208333333335,
+    "end": 44.667375
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 5,
+  "split": "test",
+  "minute": 0,
+  "floor_db": -55.429074596467686,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 5,
+  "split": "test",
+  "minute": 1,
+  "floor_db": -55.4341995218602,
+  "events": [
+   {
+    "kind": "speech",
+    "start": 18.953291666666665,
+    "end": 30.049895833333334
+   }
+  ],
+  "has_focal": false,
+  "has_speech": true
+ },
+ {
+  "stream": 5,
+  "split": "test",
+  "minute": 2,
+  "floor_db": -55.606063767074666,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Sylvia atricapilla",
+    "clip": 5134685679,
+    "start": 42.9815625,
+    "end": 54.9815625
+   },
+   {
+    "kind": "vehicle",
+    "start": 18.397625,
+    "end": 46.33647916666666
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 5,
+  "split": "test",
+  "minute": 3,
+  "floor_db": -54.8847792630413,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Turdus merula",
+    "clip": 4046586688,
+    "start": 3.734875,
+    "end": 8.598875
+   },
+   {
+    "kind": "speech",
+    "start": 40.0929375,
+    "end": 53.34883333333333
+   }
+  ],
+  "has_focal": false,
+  "has_speech": true
+ },
+ {
+  "stream": 5,
+  "split": "test",
+  "minute": 4,
+  "floor_db": -53.55989618457146,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Parus major",
+    "clip": 6253104061,
+    "start": 40.4030625,
+    "end": 52.361354166666665
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Erithacus rubecula",
+    "clip": 6871603398,
+    "start": 47.591520833333334,
+    "end": 59.591520833333334
+   },
+   {
+    "kind": "speech",
+    "start": 30.37527083333333,
+    "end": 40.99097916666667
+   },
+   {
+    "kind": "wind",
+    "start": 27.075895833333334,
+    "end": 52.827083333333334
+   }
+  ],
+  "has_focal": false,
+  "has_speech": true
+ },
+ {
+  "stream": 5,
+  "split": "test",
+  "minute": 5,
+  "floor_db": -52.72297511991402,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 5,
+  "split": "test",
+  "minute": 6,
+  "floor_db": -54.058519837392765,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Sylvia atricapilla",
+    "clip": 6179280836,
+    "start": 44.00277083333334,
+    "end": 56.00277083333334
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 5,
+  "split": "test",
+  "minute": 7,
+  "floor_db": -55.70221403473417,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Columba palumbus",
+    "clip": 5140244298,
+    "start": 36.8755,
+    "end": 45.583
+   },
+   {
+    "kind": "vehicle",
+    "start": 23.256625,
+    "end": 39.1323125
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 5,
+  "split": "test",
+  "minute": 8,
+  "floor_db": -55.340189581398974,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 5,
+  "split": "test",
+  "minute": 9,
+  "floor_db": -54.19405587142686,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 5,
+  "split": "test",
+  "minute": 10,
+  "floor_db": -53.78008456104785,
+  "events": [
+   {
+    "kind": "wind",
+    "start": 1.382375,
+    "end": 47.37225
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 5,
+  "split": "test",
+  "minute": 11,
+  "floor_db": -54.46795933202471,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 5,
+  "split": "test",
+  "minute": 12,
+  "floor_db": -53.66128116456106,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 5,
+  "split": "test",
+  "minute": 13,
+  "floor_db": -54.464251650506064,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 5,
+  "split": "test",
+  "minute": 14,
+  "floor_db": -55.35502020454075,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 5,
+  "split": "test",
+  "minute": 15,
+  "floor_db": -55.74549483465258,
+  "events": [
+   {
+    "kind": "wind",
+    "start": 20.762541666666667,
+    "end": 57.8289375
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 5,
+  "split": "test",
+  "minute": 16,
+  "floor_db": -56.523402295385495,
+  "events": [
+   {
+    "kind": "wind",
+    "start": 0.391125,
+    "end": 37.0744375
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 5,
+  "split": "test",
+  "minute": 17,
+  "floor_db": -56.80150394954267,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Sylvia atricapilla",
+    "clip": 5827416041,
+    "start": 40.79708333333333,
+    "end": 44.75541666666667
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Fringilla coelebs",
+    "clip": 5932772347,
+    "start": 9.584104166666666,
+    "end": 21.584104166666666
+   },
+   {
+    "kind": "speech",
+    "start": 27.1594375,
+    "end": 46.72422916666667
+   }
+  ],
+  "has_focal": true,
+  "has_speech": true
+ },
+ {
+  "stream": 5,
+  "split": "test",
+  "minute": 18,
+  "floor_db": -56.48095496556197,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 5,
+  "split": "test",
+  "minute": 19,
+  "floor_db": -57.786215181255706,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Turdus philomelos",
+    "clip": 5215934142,
+    "start": 4.306854166666667,
+    "end": 12.7651875
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 5,
+  "split": "test",
+  "minute": 20,
+  "floor_db": -57.10094216437673,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Turdus philomelos",
+    "clip": 6273444031,
+    "start": 21.92625,
+    "end": 33.92625
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Parus major",
+    "clip": 6334472876,
+    "start": 18.759020833333334,
+    "end": 30.759020833333334
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 5,
+  "split": "test",
+  "minute": 21,
+  "floor_db": -58.103693894525584,
+  "events": [
+   {
+    "kind": "wind",
+    "start": 4.5263333333333335,
+    "end": 33.7216875
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 5,
+  "split": "test",
+  "minute": 22,
+  "floor_db": -59.0,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 5,
+  "split": "test",
+  "minute": 23,
+  "floor_db": -57.8742233144923,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Sylvia atricapilla",
+    "clip": 6320338388,
+    "start": 29.6125,
+    "end": 41.6125
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Cyanistes caeruleus",
+    "clip": 5167972551,
+    "start": 48.12639583333333,
+    "end": 54.01447916666667
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 5,
+  "split": "test",
+  "minute": 24,
+  "floor_db": -59.0,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 5,
+  "split": "test",
+  "minute": 25,
+  "floor_db": -59.0,
+  "events": [
+   {
+    "kind": "speech",
+    "start": 1.3237916666666667,
+    "end": 35.20645833333333
+   }
+  ],
+  "has_focal": false,
+  "has_speech": true
+ },
+ {
+  "stream": 5,
+  "split": "test",
+  "minute": 26,
+  "floor_db": -59.0,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 5,
+  "split": "test",
+  "minute": 27,
+  "floor_db": -58.19155739395794,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Fringilla coelebs",
+    "clip": 6413618589,
+    "start": 0.289875,
+    "end": 12.289875
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Fringilla coelebs",
+    "clip": 5932772347,
+    "start": 14.848270833333334,
+    "end": 26.848270833333334
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 5,
+  "split": "test",
+  "minute": 28,
+  "floor_db": -58.519327781642225,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 5,
+  "split": "test",
+  "minute": 29,
+  "floor_db": -56.31257758043151,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 6,
+  "split": "test",
+  "minute": 0,
+  "floor_db": -54.481906380283014,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Parus major",
+    "clip": 6185215121,
+    "start": 36.06604166666666,
+    "end": 47.327729166666664
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Columba palumbus",
+    "clip": 5140277430,
+    "start": 23.5700625,
+    "end": 28.7300625
+   },
+   {
+    "kind": "speech",
+    "start": 12.857125,
+    "end": 31.619291666666665
+   },
+   {
+    "kind": "rain",
+    "start": 0.14170833333333333,
+    "end": 59.883604166666665
+   }
+  ],
+  "has_focal": false,
+  "has_speech": true
+ },
+ {
+  "stream": 6,
+  "split": "test",
+  "minute": 1,
+  "floor_db": -54.27664263029086,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 6,
+  "split": "test",
+  "minute": 2,
+  "floor_db": -54.49242068979086,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Sylvia atricapilla",
+    "clip": 5827416041,
+    "start": 34.165333333333336,
+    "end": 38.123666666666665
+   },
+   {
+    "kind": "vehicle",
+    "start": 5.2521875,
+    "end": 32.6646875
+   },
+   {
+    "kind": "rain",
+    "start": 4.663520833333333,
+    "end": 45.206604166666665
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 6,
+  "split": "test",
+  "minute": 3,
+  "floor_db": -54.03431357832744,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Erithacus rubecula",
+    "clip": 5188140399,
+    "start": 45.704208333333334,
+    "end": 51.56420833333333
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Turdus merula",
+    "clip": 6253265806,
+    "start": 22.8058125,
+    "end": 30.4218125
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 6,
+  "split": "test",
+  "minute": 4,
+  "floor_db": -55.25023467721925,
+  "events": [
+   {
+    "kind": "rain",
+    "start": 1.4095833333333334,
+    "end": 59.44327083333334
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 6,
+  "split": "test",
+  "minute": 5,
+  "floor_db": -56.63809740715639,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Parus major",
+    "clip": 6871285464,
+    "start": 45.3968125,
+    "end": 53.79958333333333
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Cyanistes caeruleus",
+    "clip": 6131698737,
+    "start": 10.533645833333333,
+    "end": 22.309645833333335
+   },
+   {
+    "kind": "speech",
+    "start": 19.578333333333333,
+    "end": 57.605604166666666
+   }
+  ],
+  "has_focal": false,
+  "has_speech": true
+ },
+ {
+  "stream": 6,
+  "split": "test",
+  "minute": 6,
+  "floor_db": -55.41179992466622,
+  "events": [
+   {
+    "kind": "speech",
+    "start": 13.593854166666667,
+    "end": 44.4785625
+   }
+  ],
+  "has_focal": false,
+  "has_speech": true
+ },
+ {
+  "stream": 6,
+  "split": "test",
+  "minute": 7,
+  "floor_db": -54.32804952188169,
+  "events": [
+   {
+    "kind": "wind",
+    "start": 16.186645833333333,
+    "end": 37.54322916666667
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 6,
+  "split": "test",
+  "minute": 8,
+  "floor_db": -54.82640670215779,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 6,
+  "split": "test",
+  "minute": 9,
+  "floor_db": -55.340448903259144,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 6,
+  "split": "test",
+  "minute": 10,
+  "floor_db": -55.69520457356277,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Cyanistes caeruleus",
+    "clip": 6400040098,
+    "start": 28.8706875,
+    "end": 40.75958333333333
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Turdus merula",
+    "clip": 6253265806,
+    "start": 22.9265,
+    "end": 30.5425
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 6,
+  "split": "test",
+  "minute": 11,
+  "floor_db": -55.31642954466203,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Sylvia atricapilla",
+    "clip": 6320338388,
+    "start": 34.43920833333333,
+    "end": 46.43920833333333
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Columba palumbus",
+    "clip": 6252618669,
+    "start": 5.469520833333333,
+    "end": 14.711083333333333
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Erithacus rubecula",
+    "clip": 5188140399,
+    "start": 46.6889375,
+    "end": 52.5489375
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 6,
+  "split": "test",
+  "minute": 12,
+  "floor_db": -54.983430165375346,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 6,
+  "split": "test",
+  "minute": 13,
+  "floor_db": -54.63875077434778,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 6,
+  "split": "test",
+  "minute": 14,
+  "floor_db": -54.18134072134598,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 6,
+  "split": "test",
+  "minute": 15,
+  "floor_db": -54.22519795013305,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Parus major",
+    "clip": 6163168170,
+    "start": 32.070770833333334,
+    "end": 44.06010416666667
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Cyanistes caeruleus",
+    "clip": 6400040098,
+    "start": 13.2541875,
+    "end": 25.143083333333333
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 6,
+  "split": "test",
+  "minute": 16,
+  "floor_db": -54.22698381899317,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Columba palumbus",
+    "clip": 5892647188,
+    "start": 45.639875,
+    "end": 56.371625
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Turdus merula",
+    "clip": 6253174101,
+    "start": 25.837395833333332,
+    "end": 30.481395833333334
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 6,
+  "split": "test",
+  "minute": 17,
+  "floor_db": -55.46181234996162,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Fringilla coelebs",
+    "clip": 6235319561,
+    "start": 20.657208333333333,
+    "end": 32.65720833333334
+   },
+   {
+    "kind": "speech",
+    "start": 14.4000625,
+    "end": 45.84647916666667
+   }
+  ],
+  "has_focal": false,
+  "has_speech": true
+ },
+ {
+  "stream": 6,
+  "split": "test",
+  "minute": 18,
+  "floor_db": -53.91594946932885,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 6,
+  "split": "test",
+  "minute": 19,
+  "floor_db": -54.87747656869338,
+  "events": [
+   {
+    "kind": "rain",
+    "start": 24.899729166666667,
+    "end": 57.125375
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 6,
+  "split": "test",
+  "minute": 20,
+  "floor_db": -54.749402881347166,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 6,
+  "split": "test",
+  "minute": 21,
+  "floor_db": -54.86160679117206,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 6,
+  "split": "test",
+  "minute": 22,
+  "floor_db": -54.32913427699109,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 6,
+  "split": "test",
+  "minute": 23,
+  "floor_db": -55.23491988192859,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 6,
+  "split": "test",
+  "minute": 24,
+  "floor_db": -55.71945092109797,
+  "events": [
+   {
+    "kind": "wind",
+    "start": 1.0218125,
+    "end": 42.00814583333333
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 6,
+  "split": "test",
+  "minute": 25,
+  "floor_db": -55.20346413570226,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Erithacus rubecula",
+    "clip": 6170950369,
+    "start": 7.71,
+    "end": 19.71
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 6,
+  "split": "test",
+  "minute": 26,
+  "floor_db": -55.304563522738434,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Phylloscopus collybita",
+    "clip": 5153318822,
+    "start": 46.534416666666665,
+    "end": 58.534416666666665
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 6,
+  "split": "test",
+  "minute": 27,
+  "floor_db": -55.35767372217965,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Turdus philomelos",
+    "clip": 6273444031,
+    "start": 39.20891666666667,
+    "end": 51.20891666666667
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Parus major",
+    "clip": 6869007933,
+    "start": 33.31197916666667,
+    "end": 45.31197916666667
+   },
+   {
+    "kind": "speech",
+    "start": 28.492020833333335,
+    "end": 59.414520833333334
+   },
+   {
+    "kind": "wind",
+    "start": 10.618333333333334,
+    "end": 36.6661875
+   }
+  ],
+  "has_focal": true,
+  "has_speech": true
+ },
+ {
+  "stream": 6,
+  "split": "test",
+  "minute": 28,
+  "floor_db": -54.88482417998108,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Cyanistes caeruleus",
+    "clip": 5167972551,
+    "start": 16.312729166666667,
+    "end": 22.2008125
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 6,
+  "split": "test",
+  "minute": 29,
+  "floor_db": -54.53080138406113,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Erithacus rubecula",
+    "clip": 6185007705,
+    "start": 1.08325,
+    "end": 13.08325
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Erithacus rubecula",
+    "clip": 6413149605,
+    "start": 22.117270833333333,
+    "end": 34.117270833333336
+   },
+   {
+    "kind": "wind",
+    "start": 17.2660625,
+    "end": 41.822125
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 7,
+  "split": "test",
+  "minute": 0,
+  "floor_db": -54.347546685500646,
+  "events": [
+   {
+    "kind": "speech",
+    "start": 3.659666666666667,
+    "end": 15.451125
+   }
+  ],
+  "has_focal": false,
+  "has_speech": true
+ },
+ {
+  "stream": 7,
+  "split": "test",
+  "minute": 1,
+  "floor_db": -54.4717803491665,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 7,
+  "split": "test",
+  "minute": 2,
+  "floor_db": -54.7903735450733,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 7,
+  "split": "test",
+  "minute": 3,
+  "floor_db": -54.76161870447804,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 7,
+  "split": "test",
+  "minute": 4,
+  "floor_db": -54.14637229598608,
+  "events": [
+   {
+    "kind": "speech",
+    "start": 10.975416666666666,
+    "end": 35.47229166666666
+   }
+  ],
+  "has_focal": false,
+  "has_speech": true
+ },
+ {
+  "stream": 7,
+  "split": "test",
+  "minute": 5,
+  "floor_db": -54.89070732427997,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Parus major",
+    "clip": 6273829311,
+    "start": 0.4028125,
+    "end": 9.2960625
+   },
+   {
+    "kind": "wind",
+    "start": 14.1615625,
+    "end": 36.772729166666664
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 7,
+  "split": "test",
+  "minute": 6,
+  "floor_db": -54.678924247307016,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 7,
+  "split": "test",
+  "minute": 7,
+  "floor_db": -54.10225629662759,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Turdus philomelos",
+    "clip": 5154422747,
+    "start": 42.31404166666667,
+    "end": 48.30479166666667
+   },
+   {
+    "kind": "vehicle",
+    "start": 23.17439583333333,
+    "end": 40.5391875
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 7,
+  "split": "test",
+  "minute": 8,
+  "floor_db": -55.801100249902355,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 7,
+  "split": "test",
+  "minute": 9,
+  "floor_db": -55.76229294914895,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Turdus philomelos",
+    "clip": 5087208186,
+    "start": 38.47504166666667,
+    "end": 50.47504166666667
+   },
+   {
+    "kind": "rain",
+    "start": 15.620208333333334,
+    "end": 56.101375
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 7,
+  "split": "test",
+  "minute": 10,
+  "floor_db": -55.782828125628846,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 7,
+  "split": "test",
+  "minute": 11,
+  "floor_db": -54.76892575880224,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Sylvia atricapilla",
+    "clip": 6162981414,
+    "start": 55.3469375,
+    "end": 58.66202083333334
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 7,
+  "split": "test",
+  "minute": 12,
+  "floor_db": -55.68278293888768,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 7,
+  "split": "test",
+  "minute": 13,
+  "floor_db": -55.165852841734484,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 7,
+  "split": "test",
+  "minute": 14,
+  "floor_db": -55.268215515655086,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 7,
+  "split": "test",
+  "minute": 15,
+  "floor_db": -55.907928987480815,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Parus major",
+    "clip": 6871285464,
+    "start": 20.0651875,
+    "end": 28.467958333333332
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Parus major",
+    "clip": 6334472876,
+    "start": 29.140104166666667,
+    "end": 41.14010416666667
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 7,
+  "split": "test",
+  "minute": 16,
+  "floor_db": -55.06897379163809,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 7,
+  "split": "test",
+  "minute": 17,
+  "floor_db": -55.59669784843486,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Columba palumbus",
+    "clip": 6335000727,
+    "start": 30.709270833333335,
+    "end": 42.709270833333335
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 7,
+  "split": "test",
+  "minute": 18,
+  "floor_db": -55.48824840000891,
+  "events": [
+   {
+    "kind": "speech",
+    "start": 11.354541666666666,
+    "end": 51.236104166666664
+   }
+  ],
+  "has_focal": false,
+  "has_speech": true
+ },
+ {
+  "stream": 7,
+  "split": "test",
+  "minute": 19,
+  "floor_db": -55.682067544714215,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Erithacus rubecula",
+    "clip": 6869945387,
+    "start": 37.51077083333333,
+    "end": 49.51077083333333
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 7,
+  "split": "test",
+  "minute": 20,
+  "floor_db": -54.64268471557326,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Turdus philomelos",
+    "clip": 5231404114,
+    "start": 1.8685208333333334,
+    "end": 13.868520833333333
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Cyanistes caeruleus",
+    "clip": 2620081613,
+    "start": 31.6925625,
+    "end": 43.6925625
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 7,
+  "split": "test",
+  "minute": 21,
+  "floor_db": -54.349610096351775,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 7,
+  "split": "test",
+  "minute": 22,
+  "floor_db": -53.63933460378374,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 7,
+  "split": "test",
+  "minute": 23,
+  "floor_db": -54.55849767557597,
+  "events": [
+   {
+    "kind": "vehicle",
+    "start": 11.496979166666666,
+    "end": 34.480958333333334
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 7,
+  "split": "test",
+  "minute": 24,
+  "floor_db": -53.655365017669396,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 7,
+  "split": "test",
+  "minute": 25,
+  "floor_db": -54.55947042296658,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 7,
+  "split": "test",
+  "minute": 26,
+  "floor_db": -54.97992985479766,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Sylvia atricapilla",
+    "clip": 6422186555,
+    "start": 11.334395833333334,
+    "end": 18.4810625
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 7,
+  "split": "test",
+  "minute": 27,
+  "floor_db": -54.77146126768498,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 7,
+  "split": "test",
+  "minute": 28,
+  "floor_db": -54.404903203156536,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 7,
+  "split": "test",
+  "minute": 29,
+  "floor_db": -53.56267696554957,
+  "events": [
+   {
+    "kind": "wind",
+    "start": 10.627979166666666,
+    "end": 57.78745833333333
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 8,
+  "split": "test",
+  "minute": 0,
+  "floor_db": -54.68385427485047,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 8,
+  "split": "test",
+  "minute": 1,
+  "floor_db": -54.813821510185576,
+  "events": [
+   {
+    "kind": "speech",
+    "start": 1.8049791666666666,
+    "end": 17.003229166666667
+   }
+  ],
+  "has_focal": false,
+  "has_speech": true
+ },
+ {
+  "stream": 8,
+  "split": "test",
+  "minute": 2,
+  "floor_db": -54.574877020470105,
+  "events": [
+   {
+    "kind": "rain",
+    "start": 0.792625,
+    "end": 44.2215
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 8,
+  "split": "test",
+  "minute": 3,
+  "floor_db": -54.52974963881939,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 8,
+  "split": "test",
+  "minute": 4,
+  "floor_db": -54.50296234409638,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Turdus philomelos",
+    "clip": 6422153030,
+    "start": 0.6854375,
+    "end": 12.6854375
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 8,
+  "split": "test",
+  "minute": 5,
+  "floor_db": -54.16899186235308,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Turdus merula",
+    "clip": 5133193350,
+    "start": 41.02,
+    "end": 53.02
+   },
+   {
+    "kind": "speech",
+    "start": 10.42175,
+    "end": 23.096416666666666
+   }
+  ],
+  "has_focal": false,
+  "has_speech": true
+ },
+ {
+  "stream": 8,
+  "split": "test",
+  "minute": 6,
+  "floor_db": -52.98041593211851,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 8,
+  "split": "test",
+  "minute": 7,
+  "floor_db": -52.485663957491354,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 8,
+  "split": "test",
+  "minute": 8,
+  "floor_db": -51.61403365297463,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 8,
+  "split": "test",
+  "minute": 9,
+  "floor_db": -51.69308422664596,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 8,
+  "split": "test",
+  "minute": 10,
+  "floor_db": -52.089791369644466,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Fringilla coelebs",
+    "clip": 5140417551,
+    "start": 45.2815625,
+    "end": 52.990604166666664
+   },
+   {
+    "kind": "speech",
+    "start": 19.295895833333333,
+    "end": 48.672104166666664
+   }
+  ],
+  "has_focal": false,
+  "has_speech": true
+ },
+ {
+  "stream": 8,
+  "split": "test",
+  "minute": 11,
+  "floor_db": -52.77398923555437,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Fringilla coelebs",
+    "clip": 6334724990,
+    "start": 4.9461875,
+    "end": 16.9461875
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 8,
+  "split": "test",
+  "minute": 12,
+  "floor_db": -53.10905158459229,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 8,
+  "split": "test",
+  "minute": 13,
+  "floor_db": -55.17017370157953,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Turdus philomelos",
+    "clip": 6320261077,
+    "start": 29.131666666666668,
+    "end": 41.13166666666667
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 8,
+  "split": "test",
+  "minute": 14,
+  "floor_db": -56.15356981686586,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Turdus merula",
+    "clip": 6253174101,
+    "start": 19.623270833333333,
+    "end": 24.267270833333335
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Cyanistes caeruleus",
+    "clip": 6131698737,
+    "start": 47.098708333333335,
+    "end": 58.87470833333333
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 8,
+  "split": "test",
+  "minute": 15,
+  "floor_db": -55.98320703844046,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Erithacus rubecula",
+    "clip": 6178609565,
+    "start": 13.225479166666666,
+    "end": 25.225479166666666
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Cyanistes caeruleus",
+    "clip": 6131698737,
+    "start": 10.0394375,
+    "end": 21.8154375
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 8,
+  "split": "test",
+  "minute": 16,
+  "floor_db": -55.55673399139782,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 8,
+  "split": "test",
+  "minute": 17,
+  "floor_db": -54.13486328743058,
+  "events": [
+   {
+    "kind": "speech",
+    "start": 12.627145833333334,
+    "end": 48.8395
+   }
+  ],
+  "has_focal": false,
+  "has_speech": true
+ },
+ {
+  "stream": 8,
+  "split": "test",
+  "minute": 18,
+  "floor_db": -54.53137920769561,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 8,
+  "split": "test",
+  "minute": 19,
+  "floor_db": -53.4854370120107,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Sylvia atricapilla",
+    "clip": 6422231356,
+    "start": 30.494666666666667,
+    "end": 42.49466666666667
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 8,
+  "split": "test",
+  "minute": 20,
+  "floor_db": -52.5936371836919,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Sylvia atricapilla",
+    "clip": 6320338388,
+    "start": 20.461375,
+    "end": 32.461375
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 8,
+  "split": "test",
+  "minute": 21,
+  "floor_db": -52.293625038835934,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 8,
+  "split": "test",
+  "minute": 22,
+  "floor_db": -53.242702104082696,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Turdus philomelos",
+    "clip": 5154422747,
+    "start": 9.670375,
+    "end": 15.661125
+   },
+   {
+    "kind": "vehicle",
+    "start": 20.188208333333332,
+    "end": 43.205333333333336
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 8,
+  "split": "test",
+  "minute": 23,
+  "floor_db": -53.76343571971955,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 8,
+  "split": "test",
+  "minute": 24,
+  "floor_db": -54.98010121058175,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Turdus philomelos",
+    "clip": 6273444031,
+    "start": 26.8175,
+    "end": 38.8175
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Parus major",
+    "clip": 4103168088,
+    "start": 39.72302083333334,
+    "end": 51.72302083333334
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Fringilla coelebs",
+    "clip": 5104550734,
+    "start": 16.1365,
+    "end": 25.6566875
+   },
+   {
+    "kind": "speech",
+    "start": 30.427645833333333,
+    "end": 50.86483333333333
+   }
+  ],
+  "has_focal": true,
+  "has_speech": true
+ },
+ {
+  "stream": 8,
+  "split": "test",
+  "minute": 25,
+  "floor_db": -54.697730633808646,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 8,
+  "split": "test",
+  "minute": 26,
+  "floor_db": -55.64197986928287,
+  "events": [
+   {
+    "kind": "speech",
+    "start": 13.44325,
+    "end": 45.201479166666665
+   }
+  ],
+  "has_focal": false,
+  "has_speech": true
+ },
+ {
+  "stream": 8,
+  "split": "test",
+  "minute": 27,
+  "floor_db": -56.582951401939965,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 8,
+  "split": "test",
+  "minute": 28,
+  "floor_db": -56.43962201931324,
+  "events": [
+   {
+    "kind": "speech",
+    "start": 3.7040416666666665,
+    "end": 38.696041666666666
+   }
+  ],
+  "has_focal": false,
+  "has_speech": true
+ },
+ {
+  "stream": 8,
+  "split": "test",
+  "minute": 29,
+  "floor_db": -56.52940829623509,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 9,
+  "split": "test",
+  "minute": 0,
+  "floor_db": -55.54395650762417,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Parus major",
+    "clip": 4103168088,
+    "start": 21.7533125,
+    "end": 33.7533125
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Cyanistes caeruleus",
+    "clip": 4994080281,
+    "start": 30.1395,
+    "end": 42.1395
+   },
+   {
+    "kind": "wind",
+    "start": 6.4424375,
+    "end": 31.277541666666668
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 9,
+  "split": "test",
+  "minute": 1,
+  "floor_db": -56.50801860378766,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 9,
+  "split": "test",
+  "minute": 2,
+  "floor_db": -56.98901284663879,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Sylvia atricapilla",
+    "clip": 6320338388,
+    "start": 26.791770833333334,
+    "end": 38.79177083333333
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 9,
+  "split": "test",
+  "minute": 3,
+  "floor_db": -57.99424366068187,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Fringilla coelebs",
+    "clip": 6400499144,
+    "start": 45.0860625,
+    "end": 56.09995833333333
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 9,
+  "split": "test",
+  "minute": 4,
+  "floor_db": -57.605699448311675,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 9,
+  "split": "test",
+  "minute": 5,
+  "floor_db": -57.409055530746684,
+  "events": [
+   {
+    "kind": "speech",
+    "start": 0.14264583333333333,
+    "end": 17.761979166666666
+   }
+  ],
+  "has_focal": false,
+  "has_speech": true
+ },
+ {
+  "stream": 9,
+  "split": "test",
+  "minute": 6,
+  "floor_db": -58.50008188291198,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Erithacus rubecula",
+    "clip": 6178609565,
+    "start": 7.4895625,
+    "end": 19.4895625
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Turdus merula",
+    "clip": 6235910500,
+    "start": 4.729833333333334,
+    "end": 16.729833333333332
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 9,
+  "split": "test",
+  "minute": 7,
+  "floor_db": -57.12601118863528,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Turdus merula",
+    "clip": 6253036806,
+    "start": 35.93629166666667,
+    "end": 42.805625
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Fringilla coelebs",
+    "clip": 6334724990,
+    "start": 44.04566666666667,
+    "end": 56.04566666666667
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 9,
+  "split": "test",
+  "minute": 8,
+  "floor_db": -56.88414781045047,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 9,
+  "split": "test",
+  "minute": 9,
+  "floor_db": -58.10778353336661,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 9,
+  "split": "test",
+  "minute": 10,
+  "floor_db": -59.0,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 9,
+  "split": "test",
+  "minute": 11,
+  "floor_db": -58.42870215800005,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Phylloscopus collybita",
+    "clip": 6499084510,
+    "start": 26.222666666666665,
+    "end": 38.22266666666667
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 9,
+  "split": "test",
+  "minute": 12,
+  "floor_db": -58.46140859985051,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 9,
+  "split": "test",
+  "minute": 13,
+  "floor_db": -58.81511007204507,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 9,
+  "split": "test",
+  "minute": 14,
+  "floor_db": -58.600191680383666,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 9,
+  "split": "test",
+  "minute": 15,
+  "floor_db": -59.0,
+  "events": [
+   {
+    "kind": "speech",
+    "start": 3.6319166666666667,
+    "end": 33.23041666666666
+   }
+  ],
+  "has_focal": false,
+  "has_speech": true
+ },
+ {
+  "stream": 9,
+  "split": "test",
+  "minute": 16,
+  "floor_db": -59.0,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Cyanistes caeruleus",
+    "clip": 5087056331,
+    "start": 11.2326875,
+    "end": 23.2326875
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Erithacus rubecula",
+    "clip": 4953140162,
+    "start": 25.814541666666667,
+    "end": 30.596416666666666
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 9,
+  "split": "test",
+  "minute": 17,
+  "floor_db": -59.0,
+  "events": [
+   {
+    "kind": "wind",
+    "start": 11.491770833333334,
+    "end": 53.51352083333333
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 9,
+  "split": "test",
+  "minute": 18,
+  "floor_db": -59.0,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 9,
+  "split": "test",
+  "minute": 19,
+  "floor_db": -59.0,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 9,
+  "split": "test",
+  "minute": 20,
+  "floor_db": -59.0,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 9,
+  "split": "test",
+  "minute": 21,
+  "floor_db": -59.0,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 9,
+  "split": "test",
+  "minute": 22,
+  "floor_db": -58.516422383134255,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Fringilla coelebs",
+    "clip": 5133814919,
+    "start": 46.76079166666667,
+    "end": 58.76079166666667
+   }
+  ],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 9,
+  "split": "test",
+  "minute": 23,
+  "floor_db": -58.50071008429873,
+  "events": [
+   {
+    "kind": "focal",
+    "species": "Sylvia atricapilla",
+    "clip": 5217335896,
+    "start": 3.2021458333333332,
+    "end": 15.202145833333333
+   },
+   {
+    "kind": "wind",
+    "start": 13.754104166666666,
+    "end": 48.60575
+   }
+  ],
+  "has_focal": true,
+  "has_speech": false
+ },
+ {
+  "stream": 9,
+  "split": "test",
+  "minute": 24,
+  "floor_db": -57.98473863180204,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 9,
+  "split": "test",
+  "minute": 25,
+  "floor_db": -55.95245904285146,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 9,
+  "split": "test",
+  "minute": 26,
+  "floor_db": -55.6375750394666,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 9,
+  "split": "test",
+  "minute": 27,
+  "floor_db": -54.709249523782354,
+  "events": [
+   {
+    "kind": "speech",
+    "start": 10.520708333333333,
+    "end": 30.784375
+   }
+  ],
+  "has_focal": false,
+  "has_speech": true
+ },
+ {
+  "stream": 9,
+  "split": "test",
+  "minute": 28,
+  "floor_db": -54.1819503631639,
+  "events": [],
+  "has_focal": false,
+  "has_speech": false
+ },
+ {
+  "stream": 9,
+  "split": "test",
+  "minute": 29,
+  "floor_db": -53.9061092284141,
+  "events": [
+   {
+    "kind": "bird_nontarget",
+    "species": "Columba palumbus",
+    "clip": 3705638886,
+    "start": 42.594166666666666,
+    "end": 47.288625
+   },
+   {
+    "kind": "bird_nontarget",
+    "species": "Cyanistes caeruleus",
+    "clip": 6400040098,
+    "start": 43.9734375,
+    "end": 55.86233333333333
+   },
+   {
+    "kind": "speech",
+    "start": 19.961104166666665,
+    "end": 57.630875
+   },
+   {
+    "kind": "rain",
+    "start": 5.101,
+    "end": 59.95291666666667
+   }
+  ],
+  "has_focal": false,
+  "has_speech": true
+ }
+]

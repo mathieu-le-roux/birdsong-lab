@@ -1,0 +1,149 @@
+{
+ "n_dev_minutes": 150,
+ "n_test_minutes": 150,
+ "focal_minutes_dev": 24,
+ "focal_minutes_test": 24,
+ "dev_AUC_by_variant": {
+  "no_mask": 0.8427277777777781,
+  "mask_speech>=0.1": 0.8439333333333335,
+  "mask_speech>=0.3": 0.8458500000000001,
+  "mask_speech>=0.5": 0.8430722222222224
+ },
+ "mask_variant_selected_on_dev": "mask_speech>=0.3",
+ "test_by_variant": {
+  "no_mask": {
+   "AUC": 0.9005555555555556,
+   "AUC_oracle": 0.92,
+   "AUC_random": 0.5,
+   "triage_gain_(AUC-0.5)/(oracle-0.5)": 0.9537037037037036,
+   "recall@5%listen": 0.3125,
+   "recall@10%listen": 0.5833333333333335,
+   "recall@20%listen": 0.9166666666666671,
+   "recall@30%listen": 0.9583333333333329,
+   "listen_for_recall_80": 0.14,
+   "listen_for_recall_90": 0.17333333333333334,
+   "listen_for_recall_95": 0.21333333333333335,
+   "AUC_CI": [
+    0.8656363636363636,
+    0.9293074561403508
+   ],
+   "recall@10%_CI": [
+    0.5,
+    0.75
+   ],
+   "recall@20%_CI": [
+    0.8213474025974026,
+    1.0
+   ]
+  },
+  "mask_speech>=0.1": {
+   "AUC": 0.8961111111111111,
+   "AUC_oracle": 0.92,
+   "AUC_random": 0.5,
+   "triage_gain_(AUC-0.5)/(oracle-0.5)": 0.9431216931216929,
+   "recall@5%listen": 0.3125,
+   "recall@10%listen": 0.5833333333333335,
+   "recall@20%listen": 0.9166666666666671,
+   "recall@30%listen": 0.9583333333333329,
+   "listen_for_recall_80": 0.14,
+   "listen_for_recall_90": 0.2,
+   "listen_for_recall_95": 0.29333333333333333
+  },
+  "mask_speech>=0.3": {
+   "AUC": 0.8955555555555555,
+   "AUC_oracle": 0.92,
+   "AUC_random": 0.5,
+   "triage_gain_(AUC-0.5)/(oracle-0.5)": 0.9417989417989417,
+   "recall@5%listen": 0.3125,
+   "recall@10%listen": 0.5833333333333335,
+   "recall@20%listen": 0.9166666666666671,
+   "recall@30%listen": 0.9583333333333329,
+   "listen_for_recall_80": 0.14,
+   "listen_for_recall_90": 0.2,
+   "listen_for_recall_95": 0.3,
+   "AUC_CI": [
+    0.8612733333333334,
+    0.9256689393939393
+   ],
+   "recall@10%_CI": [
+    0.5,
+    0.75
+   ],
+   "recall@20%_CI": [
+    0.7916666666666666,
+    1.0
+   ]
+  },
+  "mask_speech>=0.5": {
+   "AUC": 0.8952777777777777,
+   "AUC_oracle": 0.92,
+   "AUC_random": 0.5,
+   "triage_gain_(AUC-0.5)/(oracle-0.5)": 0.9411375661375659,
+   "recall@5%listen": 0.3125,
+   "recall@10%listen": 0.5833333333333335,
+   "recall@20%listen": 0.9166666666666671,
+   "recall@30%listen": 0.9583333333333329,
+   "listen_for_recall_80": 0.14,
+   "listen_for_recall_90": 0.2,
+   "listen_for_recall_95": 0.3
+  }
+ },
+ "operating_point": {
+  "threshold_from_dev": 0.017770469188690186,
+  "dev_recall": 0.9166666666666666,
+  "dev_listen_fraction": 0.3933333333333333,
+  "test_recall": 0.9583333333333334,
+  "test_recall_CI": [
+   0.8695652173913043,
+   1.0
+  ],
+  "test_listen_fraction": 0.3466666666666667,
+  "test_listen_fraction_CI": [
+   0.2866666666666667,
+   0.41333333333333333
+  ],
+  "test_listening_hours_saved_per_100h": 65.33333333333333,
+  "test_missed_focal_minutes": 1,
+  "test_focal_minutes": 24
+ },
+ "calibration_minute_score_test": {
+  "ECE_raw": 0.05059656143188476,
+  "Brier_raw": 0.04034809375827571,
+  "ECE_isotonic_fit_on_dev": 0.03514251177610334,
+  "Brier_isotonic": 0.04341038711544144
+ },
+ "vad_minute_detection_test": {
+  "precision": 0.9230769230769231,
+  "recall": 1.0,
+  "n_true_speech_minutes": 24
+ },
+ "privacy_at_operating_point": {
+  "speech_minutes_forwarded_to_listener": 6,
+  "of_true_speech_minutes": 24,
+  "recall_if_minutes_with_vad_speech>5%_are_never_forwarded": 0.875,
+  "listen_fraction_in_that_case": 0.3
+ },
+ "error_taxonomy_test": {
+  "missed_focal_minutes": {
+   "overlapped_by_speech": 1,
+   "overlapped_by_vehicle/wind/rain": 0,
+   "overlapped_by_other_bird": 0,
+   "no_overlap_(quiet/low_level)": 0
+  },
+  "false_alarm_minutes": {
+   "contains_nontarget_bird": 24,
+   "contains_speech": 0,
+   "contains_vehicle/wind/rain": 1,
+   "empty_background_only": 4
+  },
+  "n_false_alarms": 29
+ },
+ "false_alarm_minutes_by_nontarget_species_present": {
+  "Columba palumbus": 4,
+  "Fringilla coelebs": 7,
+  "Parus major": 5,
+  "Erithacus rubecula": 8,
+  "Turdus merula": 7,
+  "Cyanistes caeruleus": 7
+ }
+}
