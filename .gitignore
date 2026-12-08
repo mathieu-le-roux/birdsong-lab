@@ -1,0 +1,4 @@
+data/audio/
+data/wav/
+.venv/
+__pycache__/

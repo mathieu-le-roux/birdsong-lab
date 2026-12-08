@@ -1,0 +1,52 @@
+{
+ "files_with_geo": 225,
+ "geo_threshold": 0.03,
+ "true_species_masked_among_confident_detections(all files)": 0,
+ "true_pairs": 225,
+ "unfiltered": {
+  "AP_full": [
+   0.8551135968055538,
+   0.7959523890729611,
+   0.9134615706235881
+  ],
+  "AP_excerpt9s": [
+   0.8767804549856494,
+   0.8168817972666392,
+   0.9347496270365755
+  ]
+ },
+ "geo_filtered": {
+  "AP_full": [
+   0.8551135968055538,
+   0.7959523890729611,
+   0.9134615706235881
+  ],
+  "AP_excerpt9s": [
+   0.8767804549856494,
+   0.8168817972666392,
+   0.9347496270365755
+  ]
+ },
+ "delta_AP_full": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "delta_AP_excerpt": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "open_set_top1": {
+  "unfiltered_all_files": 0.7244444444444444,
+  "geo_filtered_all_files": 0.7466666666666667,
+  "unfiltered_test": 0.7395833333333334,
+  "geo_filtered_test": 0.7708333333333334,
+  "mean_species_allowed_per_site_week": 415.41333333333336,
+  "McNemar_all_files(unfiltered_only,filtered_only,p)": [
+   0,
+   5,
+   0.0625
+  ]
+ }
+}

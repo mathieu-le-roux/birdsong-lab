@@ -1,0 +1,51 @@
+# Birdsong Lab
+
+**Open-source bird species detection, evaluated honestly, with a human in the loop.**
+
+BirdNET 3.0 (Apache 2.0) on openly licensed recordings (CC0 and CC BY): held-out protocol split by observer, calibration, cluster-bootstrap confidence intervals, ablations, and a local review demo where a person accepts or rejects each detection. The model proposes, the reviewer decides.
+
+![Review demo: spectrogram, detections per window, accept and reject buttons](results/demo_screenshot.png)
+
+## Headline results
+
+Test split, 96 files, 9 European species (full methods and limits in [`docs/REPORT.md`](docs/REPORT.md)).
+
+| Metric | BirdNET 3.0 baseline (95% CI) |
+|---|---|
+| Macro average precision | 0.855 [0.796, 0.913] |
+| Top-1 accuracy, closed set (9 species) | 0.84 [0.77, 0.91] |
+| Top-1 accuracy, open set (all classes) | 0.74 [0.65, 0.83] |
+| Calibration error (ECE), raw score | 0.067 |
+| Calibration error after isotonic recalibration | 0.015 |
+
+- BirdNET 3.0 beats BirdNET 2.4 on macro-AP (difference -0.062 for 2.4, 95% CI [-0.120, -0.012]).
+- High-pass filter, overlap and 5 s windows show no robust gain. Overlap of 1 s raises closed-set top-1 from 0.844 to 0.906, but that does not survive a multiple-comparison correction, so it is suggestive only.
+- Raw scores are over-confident between 0.5 and 0.8. Recalibration fitted on development data fixes most of it.
+- A geographic and seasonal prior leaves the closed set unchanged and corrects 5 open-set answers (none made worse).
+
+## Limits, said plainly
+
+- Labels are weak and partial: one verified species per file, so a real background species counts as an error. Precision and calibration are pessimistic.
+- 96 test files. Intervals are wide and most variant differences are within noise.
+- Common European species, mostly phone recordings. Nothing here applies to rare species or other regions.
+- Perch 2.0 could not be run (out of memory on the 2 GB machine), so it is not evaluated and no claim is made about it.
+
+## What is in the repo
+
+| Path | Content |
+|---|---|
+| `docs/REPORT.md` | Methods, results, limitations, reproduction steps |
+| `scripts/` | Numbered pipeline, run in order |
+| `src/birdsonglab/evalkit.py` | Metrics, bootstrap, calibration |
+| `results/` | Metrics, figures, window-level model outputs (`results/raw/`) |
+| `demo/index.html` | Local review demo. Open it in a browser. Not deployed |
+| `data/manifest.csv` | Every recording with author, licence, source URL, date |
+| `requirements.lock` | Pinned versions (birdnet 1.6.0, Python 3.12) |
+
+Steps 03 to 07 run from the saved model outputs, without audio or models.
+
+## Data and licences
+
+Audio is not included. Recordings are iNaturalist research-grade observations retrieved through GBIF, licensed CC0-1.0 or CC-BY-4.0. Credit the authors listed in the manifest when you use them. Spectrograms in the demo are derived images and carry the same credit. BirdNET 3.0 weights are Apache 2.0 with an acceptable use policy. BirdNET 2.4 (CC BY-NC-SA 4.0) is used only as a private comparison.
+
+Private repository. Nothing here is published.
