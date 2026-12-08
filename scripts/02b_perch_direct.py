@@ -4,12 +4,13 @@ usage: 02b_perch_direct.py TAG [--overlap S] [--budget SEC]. Resumable in chunks
 import os, sys, time, argparse, pathlib, numpy as np, pandas as pd, scipy.io.wavfile as wf, scipy.signal as sg
 os.environ["TF_CPP_MIN_LOG_LEVEL"]="3"
 def main():
-    ap=argparse.ArgumentParser(); ap.add_argument("tag"); ap.add_argument("--overlap",type=float,default=0.0); ap.add_argument("--budget",type=float,default=95); a=ap.parse_args(); t0=time.time()
+    ap=argparse.ArgumentParser(); ap.add_argument("tag"); ap.add_argument("--overlap",type=float,default=0.0); ap.add_argument("--budget",type=float,default=95); ap.add_argument("--split",default=None); a=ap.parse_args(); t0=time.time()
     import tensorflow as tf
     P=os.path.expanduser("~/.local/share/birdnet/acoustic-models/perch-v2/perch-v2-cpu"); mdl=tf.saved_model.load(P); f=mdl.signatures["serving_default"]
     labels=pd.read_csv(P+"/assets/labels.csv")["inat2024_fsd50k"].astype(str).tolist(); SR,W=32000,160000; hop=int((5.0-a.overlap)*SR)
-    files=pd.read_csv("data/manifest.csv")["file"].tolist(); out=pathlib.Path("results/raw")/a.tag; out.mkdir(parents=True,exist_ok=True); done=True
+    mf=pd.read_csv("data/manifest.csv"); files=mf["file"].tolist(); keep=set(mf.index[mf["split"]==a.split]) if a.split else set(range(len(files))); out=pathlib.Path("results/raw")/a.tag; out.mkdir(parents=True,exist_ok=True); done=True
     for i in range(0,len(files),1):
+        if i not in keep: continue
         o=out/f"f{i:04d}.parquet"
         if o.exists(): continue
         if time.time()-t0>a.budget: done=False; break

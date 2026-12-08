@@ -21,6 +21,7 @@ Test split, 96 files, 9 European species (full methods and limits in [`docs/REPO
 - BirdNET 3.0 beats BirdNET 2.4 on macro-AP (difference -0.062 for 2.4, 95% CI [-0.120, -0.012]).
 - High-pass filter, overlap and 5 s windows show no robust gain. Overlap of 1 s raises closed-set top-1 from 0.844 to 0.906, but that does not survive a multiple-comparison correction, so it is suggestive only.
 - Raw scores are over-confident between 0.5 and 0.8. Recalibration fitted on development data fixes most of it.
+- Perch 2.0 (test split only) scores macro-AP 0.878 [0.825, 0.947] against 0.855 for BirdNET 3.0. The paired difference is +0.023 [-0.008, 0.063], so the two models are statistically indistinguishable on this sample.
 - A geographic and seasonal prior leaves the closed set unchanged and corrects 5 open-set answers (none made worse).
 
 ## Triage: how much listening can a detector save?
@@ -34,7 +35,7 @@ A second study on top of the lab: a passive sensor records all day, experts can 
 - Labels are weak and partial: one verified species per file, so a real background species counts as an error. Precision and calibration are pessimistic.
 - 96 test files. Intervals are wide and most variant differences are within noise.
 - Common European species, mostly phone recordings. Nothing here applies to rare species or other regions.
-- Perch 2.0 could not be run (out of memory on the 2 GB machine), so it is not evaluated and no claim is made about it.
+- Perch 2.0 was run on the test split only (no development threshold or calibration), and its weights licence was not checked, so its results are for private comparison.
 
 ## What is in the repo
 
@@ -53,6 +54,6 @@ Steps 03 to 07 run from the saved model outputs, without audio or models.
 
 ## Data and licences
 
-Audio is not included. Recordings are iNaturalist research-grade observations retrieved through GBIF, licensed CC0-1.0 or CC-BY-4.0. Credit the authors listed in the manifest when you use them. Spectrograms in the demo are derived images and carry the same credit. BirdNET 3.0 weights are Apache 2.0 with an acceptable use policy. BirdNET 2.4 (CC BY-NC-SA 4.0) is used only as a private comparison.
+Audio is not included. Recordings are iNaturalist research-grade observations retrieved through GBIF, licensed CC0-1.0 or CC-BY-4.0. Credit the authors listed in the manifest when you use them. Spectrograms in the demo are derived images and carry the same credit. BirdNET 3.0 weights are Apache 2.0 with an acceptable use policy. BirdNET 2.4 (CC BY-NC-SA 4.0) is used only as a private comparison, and the Perch 2.0 weights licence was not checked.
 
 Private repository. Nothing here is published.

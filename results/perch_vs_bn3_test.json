@@ -1,0 +1,76 @@
+{
+ "bn3_base": {
+  "AP_full": [
+   0.8551135968055538,
+   0.8024251522269106,
+   0.9169956102098958
+  ],
+  "AP_first10s": [
+   0.8767804549856494,
+   0.8165169761162746,
+   0.9355931757344979
+  ],
+  "top1_closed": [
+   0.84375,
+   0.7737941826215022,
+   0.909111384111384
+  ],
+  "per_class_AP": {
+   "Columba palumbus": 0.7854166666666667,
+   "Cyanistes caeruleus": 0.5388573232323233,
+   "Erithacus rubecula": 0.9175,
+   "Fringilla coelebs": 0.975983292725374,
+   "Parus major": 0.8426046176046176,
+   "Phylloscopus collybita": 0.8548523698523698,
+   "Sylvia atricapilla": 0.9437932437932438,
+   "Turdus merula": 0.8766973970579284,
+   "Turdus philomelos": 0.9603174603174605
+  }
+ },
+ "perch_base": {
+  "AP_full": [
+   0.8783949804102948,
+   0.8250753252985205,
+   0.9473550677803856
+  ],
+  "AP_first10s": [
+   0.8915989843415366,
+   0.8412116604958774,
+   0.95245514389602
+  ],
+  "top1_closed": [
+   0.875,
+   0.8131842456608812,
+   0.9361702127659575
+  ],
+  "per_class_AP": {
+   "Columba palumbus": 0.7807921245421245,
+   "Cyanistes caeruleus": 0.7701388888888889,
+   "Erithacus rubecula": 0.9194230769230769,
+   "Fringilla coelebs": 1.0,
+   "Parus major": 0.8048047911684276,
+   "Phylloscopus collybita": 0.8355880230880229,
+   "Sylvia atricapilla": 0.9277158027158029,
+   "Turdus merula": 0.8670921163663099,
+   "Turdus philomelos": 1.0000000000000002
+  }
+ },
+ "perch_minus_bn3": {
+  "dAP_full": [
+   0.02328138360474108,
+   -0.008065080476088912,
+   0.06270613807229539
+  ],
+  "dAP_first10s": [
+   0.014818529355887233,
+   -0.019024969435211314,
+   0.06761014365054815
+  ]
+ },
+ "McNemar_top1_closed": {
+  "bn3_only_correct": 4,
+  "perch_only_correct": 7,
+  "p_exact": 0.548828125
+ },
+ "kappa_top1_class_agreement": 0.8702064896755162
+}

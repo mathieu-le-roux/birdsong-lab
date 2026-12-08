@@ -12,7 +12,7 @@ How well do open-source acoustic models identify common European bird species in
 
 **Split.** By observer: 129 development files, 96 test files, no observer in both. Thresholds and calibrators are fitted on development files only. All headline numbers are on the test split.
 
-**Models.** BirdNET 3.0 acoustic model (ONNX, 11,725 classes, Apache 2.0 weights) with default 3 s windows; BirdNET 2.4 (TFLite via LiteRT, CC BY-NC-SA 4.0 weights, used here only as a private comparison). Library versions are pinned in `requirements.lock` (birdnet 1.6.0, Python 3.12). Perch 2.0 could not be run: its TensorFlow worker was killed for lack of memory on the 2 GB machine used. It is therefore not evaluated, and no claim is made about it.
+**Models.** BirdNET 3.0 acoustic model (ONNX, 11,725 classes, Apache 2.0 weights) with default 3 s windows; BirdNET 2.4 (TFLite via LiteRT, CC BY-NC-SA 4.0 weights, used here only as a private comparison). Library versions are pinned in `requirements.lock` (birdnet 1.6.0, Python 3.12). Perch 2.0 (Google DeepMind, 5 s windows at 32 kHz, about 15,000 classes) is evaluated on the test split only (section 3.6). The library's multi-process pipeline ran out of memory on the 2 GB machine, so `scripts/02b_perch_direct.py` runs the SavedModel in a single process, one window at a time (peak memory about 1.3 GB, about 1.7 s per window on one CPU).
 
 **Scoring unit.** Each model returns a confidence per 3 s window and class. A file-level score for class c is the maximum over windows (0 if below the 0.01 logging floor). Evaluation is one-vs-rest over (file, class) pairs: a pair is positive when the file's verified species is c. Background species are not annotated, so a "false positive" can be a real species that was audible (see Limitations).
 
@@ -71,6 +71,17 @@ Inside the closed 9-class set, the filter changes nothing: all nine species are 
 
 With a crude dynamic-range proxy (90th minus 20th percentile of frame energy in 1 to 10 kHz, in tertiles over all 225 files), closed-set top-1 accuracy is 0.84 (low), 0.79 (mid) and 0.88 (high), with overlapping 95% Clopper-Pearson intervals (for example mid: 0.68 to 0.87). The proxy is not a calibrated SNR; no relationship between it and accuracy is demonstrated here.
 
+### 3.6 Perch 2.0 vs BirdNET 3.0 (test split only, n = 96)
+
+Perch was run on test files only, to fit the compute budget, so there is no dev-fitted threshold, F1 or recalibration for it. Its scores are sigmoid(logit) and are not calibrated probabilities. The fixed-duration view uses windows ending within the first 10 s for both models.
+
+| Model | Macro-AP full [CI] | Macro-AP first 10 s [CI] | Top-1 closed set [CI] |
+|---|---|---|---|
+| BirdNET 3.0 | 0.855 [0.802, 0.917] | 0.877 [0.817, 0.936] | 0.844 [0.774, 0.909] |
+| Perch 2.0 | 0.878 [0.825, 0.947] | 0.892 [0.841, 0.952] | 0.875 [0.813, 0.936] |
+
+Paired difference (Perch minus BirdNET 3.0) in macro-AP: +0.023 [-0.008, 0.063] on full files, +0.015 [-0.019, 0.068] on the first 10 s. Top-1: Perch alone correct on 7 files, BirdNET 3.0 alone on 4 (exact McNemar p = 0.55). Agreement of the two models' top-1 class: Cohen's kappa 0.87. The models are statistically indistinguishable on this sample. The largest per-class difference is Eurasian Blue Tit (AP 0.77 for Perch, 0.54 for BirdNET 3.0), a single class on small n and not tested on its own. Perch licence: weights not checked.
+
 ## 4. Limitations
 
 - **Weak, partial labels.** Each file carries one community-verified species. Other species singing in the same recording are not annotated, so they count as errors. The demo shows a blackbird recording where wood pigeon and chiffchaff detections are plausible real background species. Precision, AP and calibration are therefore pessimistic estimates for detection, and specific to this balanced, weakly labelled sample: with 9 classes at equal frequency, AP and the calibration curves do not transfer to real soundscapes with different prevalence.
@@ -78,8 +89,8 @@ With a crude dynamic-range proxy (90th minus 20th percentile of frame energy in 
 - **Small test set.** 96 files from the test observers; intervals are wide, and most pairwise differences between pipeline variants are within noise. Five tests were run without correction in the tables above.
 - **Sample composition.** Common European species, recordings made mainly with phones; results do not apply to rare species, other regions or other taxa.
 - **Calibration** was fitted on development files drawn from the same distribution; it does not carry over to other recording conditions.
-- **Not evaluated:** Perch 2.0 (out of memory on the available machine), source separation, speaker diarization of overlapping birds. pyannote targets human speech and was not used.
-- **Licences.** BirdNET 3.0 weights are Apache 2.0 with an acceptable use policy; BirdNET 2.4 is CC BY-NC-SA 4.0 and is used only as a private comparison. Recordings are CC0-1.0 or CC-BY-4.0 and must be credited (author, licence, source link) in any use. Spectrogram images in the demo are derived works and carry the same credit. The licence of Perch 2.0 weights was not checked.
+- **Not evaluated:** Perch 2.0 on the development split (no Perch threshold or calibration), source separation, speaker diarization of overlapping birds. pyannote targets human speech and was not used in this part.
+- **Licences.** BirdNET 3.0 weights are Apache 2.0 with an acceptable use policy; BirdNET 2.4 is CC BY-NC-SA 4.0 and is used only as a private comparison. Recordings are CC0-1.0 or CC-BY-4.0 and must be credited (author, licence, source link) in any use. Spectrogram images in the demo are derived works and carry the same credit. The licence of Perch 2.0 weights was not checked, so Perch results are for private comparison.
 
 ## 5. Reproduce
 
