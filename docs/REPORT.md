@@ -1,6 +1,6 @@
 # Birdsong Lab: evaluating open-source bird species detectors on openly licensed recordings
 
-Status: private working report. All numbers come from the scripts in this repository and can be regenerated from `data/manifest.csv`.
+Status: working report. All numbers come from the scripts in this repository and can be regenerated from `data/manifest.csv`.
 
 ## 1. Question
 

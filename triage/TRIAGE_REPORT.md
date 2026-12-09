@@ -1,6 +1,6 @@
 # Acoustic monitoring triage: how much listening can a detector save?
 
-Status: private working report, scenario built on top of Birdsong Lab. Everything runs from the scripts in `triage/scripts/`.
+Status: working report, scenario built on top of Birdsong Lab. Everything runs from the scripts in `triage/scripts/`.
 
 ## 1. Scenario and question
 
