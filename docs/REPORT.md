@@ -12,7 +12,7 @@ How well do open-source acoustic models identify common European bird species in
 
 **Split.** By observer: 129 development files, 96 test files, no observer in both. Thresholds and calibrators are fitted on development files only. All headline numbers are on the test split.
 
-**Models.** BirdNET 3.0 acoustic model (ONNX, 11,725 classes, Apache 2.0 weights) with default 3 s windows; BirdNET 2.4 (TFLite via LiteRT, CC BY-NC-SA 4.0 weights, used here only as a private comparison). Library versions are pinned in `requirements.lock` (birdnet 1.6.0, Python 3.12). Perch 2.0 (Google DeepMind, 5 s windows at 32 kHz, about 15,000 classes) is evaluated on the test split only (section 3.6). The library's multi-process pipeline ran out of memory on the 2 GB machine, so `scripts/02b_perch_direct.py` runs the SavedModel in a single process, one window at a time (peak memory about 1.3 GB, about 1.7 s per window on one CPU).
+**Models.** BirdNET 3.0 acoustic model (ONNX, 11,725 classes, Apache 2.0 weights) with default 3 s windows; BirdNET 2.4 (TFLite via LiteRT, CC BY-NC-SA 4.0 weights, used here only as a non-commercial comparison, weights not redistributed). Library versions are pinned in `requirements.lock` (birdnet 1.6.0, Python 3.12). Perch 2.0 (Google DeepMind, 5 s windows at 32 kHz, about 15,000 classes) is evaluated on the test split only (section 3.6). The library's multi-process pipeline ran out of memory on the 2 GB machine, so `scripts/02b_perch_direct.py` runs the SavedModel in a single process, one window at a time (peak memory about 1.3 GB, about 1.7 s per window on one CPU).
 
 **Scoring unit.** Each model returns a confidence per 3 s window and class. A file-level score for class c is the maximum over windows (0 if below the 0.01 logging floor). Evaluation is one-vs-rest over (file, class) pairs: a pair is positive when the file's verified species is c. Background species are not annotated, so a "false positive" can be a real species that was audible (see Limitations).
 
@@ -90,7 +90,7 @@ Paired difference (Perch minus BirdNET 3.0) in macro-AP: +0.023 [-0.008, 0.063] 
 - **Sample composition.** Common European species, recordings made mainly with phones; results do not apply to rare species, other regions or other taxa.
 - **Calibration** was fitted on development files drawn from the same distribution; it does not carry over to other recording conditions.
 - **Not evaluated:** Perch 2.0 on the development split (no Perch threshold or calibration), source separation, speaker diarization of overlapping birds. pyannote targets human speech and was not used in this part.
-- **Licences.** BirdNET 3.0 weights are Apache 2.0 with an acceptable use policy; BirdNET 2.4 is CC BY-NC-SA 4.0 and is used only as a private comparison. Recordings are CC0-1.0 or CC-BY-4.0 and must be credited (author, licence, source link) in any use. Spectrogram images in the demo are derived works and carry the same credit. The licence of Perch 2.0 weights was not checked, so Perch results are for private comparison.
+- **Licences.** BirdNET 3.0 weights are Apache 2.0 with an acceptable use policy; BirdNET 2.4 is CC BY-NC-SA 4.0 and is used only as a non-commercial comparison, weights not redistributed. Recordings are CC0-1.0 or CC-BY-4.0 and must be credited (author, licence, source link) in any use. Spectrogram images in the demo are derived works and carry the same credit. The licence of Perch 2.0 weights was not checked, so Perch results are for private comparison.
 
 ## 5. Reproduce
 

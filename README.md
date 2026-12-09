@@ -35,7 +35,7 @@ A second study on top of the lab: a passive sensor records all day, experts can 
 - Labels are weak and partial: one verified species per file, so a real background species counts as an error. Precision and calibration are pessimistic.
 - 96 test files. Intervals are wide and most variant differences are within noise.
 - Common European species, mostly phone recordings. Nothing here applies to rare species or other regions.
-- Perch 2.0 was run on the test split only (no development threshold or calibration), and its weights licence was not checked, so its results are for private comparison.
+- Perch 2.0 was run on the test split only (no development threshold or calibration). Its weights come with the `birdnet` package and are not redistributed here. Check Google's terms for the Perch weights before reusing them.
 
 ## What is in the repo
 
@@ -47,13 +47,14 @@ A second study on top of the lab: a passive sensor records all day, experts can 
 | `results/` | Metrics, figures, window-level model outputs (`results/raw/`) |
 | `triage/` | Listening-triage study: scripts, streams' scores, report |
 | `demo/index.html` | Local review demo. Open it in a browser. Not deployed |
-| `data/manifest.csv` | Every recording with author, licence, source URL, date |
+| `data/manifest.csv` | Every recording with author, licence, source URL, date, location rounded to 0.01 degree |
+| `ATTRIBUTION.md` | Credit table for the CC0 and CC BY recordings |
 | `requirements.lock` | Pinned versions (birdnet 1.6.0, Python 3.12) |
 
 Steps 03 to 07 run from the saved model outputs, without audio or models.
 
 ## Data and licences
 
-Audio is not included. Recordings are iNaturalist research-grade observations retrieved through GBIF, licensed CC0-1.0 or CC-BY-4.0. Credit the authors listed in the manifest when you use them. Spectrograms in the demo are derived images and carry the same credit. BirdNET 3.0 weights are Apache 2.0 with an acceptable use policy. BirdNET 2.4 (CC BY-NC-SA 4.0) is used only as a private comparison, and the Perch 2.0 weights licence was not checked.
+Audio is not included. Recordings are iNaturalist research-grade observations retrieved through GBIF, licensed CC0-1.0 or CC-BY-4.0. Credit the authors listed in the manifest when you use them. Spectrograms in the demo are derived images and carry the same credit. BirdNET 3.0 weights are Apache 2.0 with an acceptable use policy. BirdNET 2.4 (CC BY-NC-SA 4.0 weights) is used only as a non-commercial comparison; no weights are redistributed. For Perch 2.0, check Google's terms for the weights before reuse. Full per-recording credits are in [`ATTRIBUTION.md`](ATTRIBUTION.md). Coordinates in the manifest are rounded to 0.01 degree (about 1 km).
 
-Private repository. Nothing here is published.
+Code: MIT (see `LICENSE`). Data and model weights keep their own licences, listed above.

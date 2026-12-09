@@ -1,10 +1,10 @@
-"""Human-voice detection with pyannote/segmentation-3.0 (gated HF model; token read from /tmp/hf_token.txt, never printed).
+"""Human-voice detection with pyannote/segmentation-3.0 (gated HF model; token read from HF_TOKEN or a local token file, never printed).
 Writes triage/results/raw/vadpy_stream{s}.npy: float16 array of shape (600,) = fraction of pyannote output frames
 with any-speaker probability > 0.5 inside each 3 s window (same window grid as the BirdNET pass in 03_detect.py).
 Resumable per stream. Runs in the /tmp/pa venv (torch + pyannote.audio 4.2.0)."""
 import os, sys, time, pathlib
 import numpy as np
-os.environ["HF_TOKEN"] = open("/tmp/hf_token.txt").read().strip()  # file is 0600, deleted after the run
+os.environ.setdefault("HF_TOKEN", open("/tmp/hf_token.txt").read().strip() if os.path.exists("/tmp/hf_token.txt") else "")
 import torch, scipy.io.wavfile as wf, scipy.signal as sg
 from pyannote.audio import Model, Inference
 
