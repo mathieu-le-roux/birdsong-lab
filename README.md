@@ -47,7 +47,7 @@ A second study on top of the lab: a passive sensor records all day, experts can 
 | `results/` | Metrics, figures, window-level model outputs (`results/raw/`) |
 | `triage/` | Listening-triage study: scripts, streams' scores, report |
 | `demo/index.html` | Local review demo. Open it in a browser. Not deployed |
-| `data/manifest.csv` | Every recording with author, licence, source URL, date, location rounded to 0.01 degree |
+| `data/manifest.csv` | Every recording with author, licence, source URL, date, location rounded to 0.1 degree |
 | `ATTRIBUTION.md` | Credit table for the CC0 and CC BY recordings |
 | `requirements.lock` | Pinned versions (birdnet 1.6.0, Python 3.12) |
 
@@ -55,6 +55,6 @@ Steps 03 to 07 run from the saved model outputs, without audio or models.
 
 ## Data and licences
 
-Audio is not included. Recordings are iNaturalist research-grade observations retrieved through GBIF, licensed CC0-1.0 or CC-BY-4.0. Credit the authors listed in the manifest when you use them. Spectrograms in the demo are derived images and carry the same credit. BirdNET 3.0 weights are Apache 2.0 with an acceptable use policy. BirdNET 2.4 (CC BY-NC-SA 4.0 weights) is used only as a non-commercial comparison; no weights are redistributed. For Perch 2.0, check Google's terms for the weights before reuse. Full per-recording credits are in [`ATTRIBUTION.md`](ATTRIBUTION.md). Coordinates in the manifest are rounded to 0.01 degree (about 1 km).
+Audio is not included. Recordings are iNaturalist research-grade observations retrieved through GBIF, licensed CC0-1.0 or CC-BY-4.0. Credit the authors listed in the manifest when you use them. Spectrograms in the demo are derived images and carry the same credit. BirdNET 3.0 weights are Apache 2.0 with an acceptable use policy. BirdNET 2.4 (CC BY-NC-SA 4.0 weights) is used only as a non-commercial comparison; no weights are redistributed. For Perch 2.0, check Google's terms for the weights before reuse. Full per-recording credits are in [`ATTRIBUTION.md`](ATTRIBUTION.md). Coordinates in the manifest are rounded to 0.1 degree (about 10 km), which is the resolution the geographic ablation uses, so step 05 reproduces unchanged.
 
 Code: MIT (see `LICENSE`). Data and model weights keep their own licences, listed above.
