@@ -1,4 +1,4 @@
-"""Human-voice detection with Silero VAD (ONNX, MIT licence). Used because pyannote weights are gated on Hugging Face (HTTP 401 without a token and accepted terms)."""
+"""Human-voice detection with Silero VAD (ONNX, MIT licence). One of two voice detectors evaluated in triage/; the other is pyannote/segmentation-3.0 (see triage/scripts/05_pyannote_vad.py)."""
 import numpy as np, onnxruntime as ort
 class SileroVAD:
     def __init__(self,path="triage/data/silero_vad.onnx"):
